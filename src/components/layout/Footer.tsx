@@ -17,12 +17,12 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* About Section */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
-            <h3 className="font-headline text-3xl font-extrabold tracking-tight">AYUVAN</h3>
+            <h3 className="font-headline text-3xl font-extrabold tracking-tight text-white">AYUVAN</h3>
             <p className="text-sm text-primary-foreground/90">
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
             </p>
             <p className="text-xs text-primary-foreground/90">
-              © {new Date().getFullYear()} AYUVAN. All rights reserved
+              © 2024 AYUVAN. All rights reserved
             </p>
           </div>
 
