@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { articles } from "@/lib/mock-data";
+import { Badge } from "@/components/ui/badge";
 
 const benefits = [
   {
@@ -36,39 +37,47 @@ export default function Home() {
     <div className="flex flex-col min-h-[calc(100vh-4rem)]">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative w-full py-24 md:py-32 lg:py-40">
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              fill
-              className="object-cover object-center"
-              priority
-              data-ai-hint={heroImage.imageHint}
-            />
-          )}
-          <div className="absolute inset-0 bg-background/50" />
-          <div className="container relative px-4 md:px-6 text-center text-card-foreground">
-            <div className="mx-auto max-w-3xl space-y-4">
-              <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl text-shadow-lg">
-                Healthier Plants, Heartier Harvests
+        <section className="w-full bg-background">
+          <div className="container mx-auto grid min-h-[60vh] grid-cols-1 items-center gap-12 px-4 py-12 md:grid-cols-2 md:px-6 lg:py-20">
+            <div className="space-y-6 text-center md:text-left">
+              <h1 className="font-headline text-4xl font-bold tracking-tighter text-foreground sm:text-5xl md:text-6xl">
+                Detect Plant Disease With AI
               </h1>
-              <p className="text-lg md:text-xl">
-                AyuVan helps you diagnose plant diseases instantly. Just upload a photo of a leaf to get started.
+              <p className="max-w-xl text-lg text-muted-foreground md:text-xl">
+                Upload an image and get instant disease prediction with actionable insights. Protect your plant and crops with cutting-edge Artificial Intelligence.
               </p>
-              <div className="flex justify-center">
+              <div className="flex flex-col gap-4 sm:flex-row sm:justify-center md:justify-start">
                 <Link href="/diagnose">
-                  <Button size="lg">
-                    Diagnose Your Plant <ArrowRight className="ml-2 h-5 w-5" />
-                  </Button>
+                  <Button size="lg" className="w-full sm:w-auto">Detect</Button>
+                </Link>
+                <Link href="/about">
+                  <Button size="lg" variant="secondary" className="w-full sm:w-auto">About</Button>
                 </Link>
               </div>
+              <div className="flex items-center justify-center gap-4 text-sm text-muted-foreground md:justify-start">
+                <span>• Accuracy</span>
+                <span>• Instant Result</span>
+                <span>• Expert Backed</span>
+              </div>
+            </div>
+            <div className="relative h-64 w-full overflow-hidden rounded-lg shadow-2xl md:h-full">
+              {heroImage && (
+                <Image
+                  src={heroImage.imageUrl}
+                  alt={heroImage.description}
+                  fill
+                  className="object-cover"
+                  priority
+                  data-ai-hint={heroImage.imageHint}
+                />
+              )}
+              <Badge className="absolute right-4 top-4 border-2 border-background/50 bg-primary/80 text-primary-foreground backdrop-blur-sm">AI Analyzing</Badge>
             </div>
           </div>
         </section>
 
         {/* Benefits Section */}
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-background">
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/20">
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
@@ -100,7 +109,7 @@ export default function Home() {
         </section>
 
         {/* Articles Section */}
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-background">
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">

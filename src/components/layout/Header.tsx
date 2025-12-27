@@ -15,6 +15,7 @@ const navLinks = [
   { href: "/diagnose", label: "Diagnose" },
   { href: "/library", label: "Library" },
   { href: "/articles", label: "Articles" },
+  { href: "/about", label: "About" },
 ];
 
 export function Header() {
