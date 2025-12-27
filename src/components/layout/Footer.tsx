@@ -14,16 +14,16 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-foreground text-background">
+    <footer className="bg-primary text-primary-foreground">
       <div className="container mx-auto px-4 pt-16 pb-8 md:px-6">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* About Section */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
             <h3 className="font-headline text-2xl font-bold">AYUVAN</h3>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-primary-foreground/80">
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
             </p>
-            <p className="text-xs text-muted-foreground/70">
+            <p className="text-xs text-primary-foreground/70">
               © {year} AYUVAN. All rights reserved
             </p>
           </div>
@@ -32,9 +32,9 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold uppercase tracking-wider text-sm">Quick Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="text-muted-foreground hover:text-background">Privacy Policy</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-background">Terms of Service</Link></li>
-              <li><Link href="/#contact" className="text-muted-foreground hover:text-background">Contact</Link></li>
+              <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Privacy Policy</Link></li>
+              <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Terms of Service</Link></li>
+              <li><Link href="/#contact" className="text-primary-foreground/80 hover:text-primary-foreground">Contact</Link></li>
             </ul>
           </div>
 
@@ -42,49 +42,49 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold uppercase tracking-wider text-sm">Company</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/about" className="text-muted-foreground hover:text-background">Our Story</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-background">Partnership</Link></li>
-              <li><Link href="#" className="text-muted-foreground hover:text-background">Sponsorship</Link></li>
+              <li><Link href="/about" className="text-primary-foreground/80 hover:text-primary-foreground">Our Story</Link></li>
+              <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Partnership</Link></li>
+              <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Sponsorship</Link></li>
             </ul>
           </div>
 
           {/* Contact */}
           <div className="space-y-4">
             <h4 className="font-semibold uppercase tracking-wider text-sm">Contact</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="mailto:aayushxidsu.11am@gmail.com" className="hover:text-background">aayushxidsu.11am@gmail.com</a></li>
+            <ul className="space-y-2 text-sm text-primary-foreground/80">
+              <li><a href="mailto:aayushxidsu.11am@gmail.com" className="hover:text-primary-foreground">aayushxidsu.11am@gmail.com</a></li>
               <li>+91 7894038559</li>
               <li>Nuapada, ODISHA</li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-12 border-t border-border/20 pt-8">
+        <div className="mt-12 border-t border-primary-foreground/20 pt-8">
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
                 <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
                     {socialLinks.map(link => (
-                        <Link href={link.href} key={link.name} className="flex items-center gap-1 text-sm font-semibold uppercase tracking-wider text-muted-foreground transition-colors hover:text-background">
+                        <Link href={link.href} key={link.name} className="flex items-center gap-1 text-sm font-semibold uppercase tracking-wider text-primary-foreground/80 transition-colors hover:text-primary-foreground">
                             {link.name} <ArrowRight className="h-4 w-4"/>
                         </Link>
                     ))}
                 </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                <div className="flex items-center gap-2 text-sm text-primary-foreground/80">
                     Made with <Heart className="h-4 w-4 text-red-500 fill-current" /> by aayush_xid_su
                 </div>
             </div>
         </div>
 
         <div className="mt-12 text-center">
-            <span className="font-headline text-8xl font-black text-background/5 tracking-widest md:text-9xl">
+            <span className="font-headline text-8xl font-black text-primary-foreground/5 tracking-widest md:text-9xl">
                 AYUVAN
             </span>
         </div>
         
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-muted-foreground/70">
-            <Link href="#" className="hover:text-background">DPA</Link>
-            <Link href="#" className="hover:text-background">T&C</Link>
-            <Link href="#" className="hover:text-background">IMPRINT</Link>
-            <Link href="#" className="hover:text-background">DATA PRIVACY</Link>
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-primary-foreground/70">
+            <Link href="#" className="hover:text-primary-foreground">DPA</Link>
+            <Link href="#" className="hover:text-primary-foreground">T&C</Link>
+            <Link href="#" className="hover:text-primary-foreground">IMPRINT</Link>
+            <Link href="#" className="hover:text-primary-foreground">DATA PRIVACY</Link>
         </div>
 
       </div>
