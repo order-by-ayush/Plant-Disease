@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Bot, BookOpen, Newspaper } from "lucide-react";
+import { ArrowRight, Bot, BookOpen, Newspaper, Camera, Stethoscope, Target, BrainCircuit, Globe } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
@@ -28,6 +28,42 @@ const benefits = [
     imageUrlId: "benefit-articles",
   },
 ];
+
+const howItWorksSteps = [
+    {
+        icon: <Camera className="h-10 w-10 text-primary" />,
+        title: "Upload Image",
+        description: "Take a clear photo of the affected leaf and upload it to our platform. Our system accepts JPG, PNG, and WebP formats."
+    },
+    {
+        icon: <Bot className="h-10 w-10 text-primary" />,
+        title: "AI Analyzes the Disease",
+        description: "Our advanced machine learning model analyzes the image, identifying patterns and symptoms with 99% accuracy in seconds."
+    },
+    {
+        icon: <Stethoscope className="h-10 w-10 text-primary" />,
+        title: "Get Diagnosis & Treatment",
+        description: "Receive instant disease identification, confidence score, and expert-backed treatment recommendations."
+    }
+];
+
+const features = [
+    {
+        icon: <Target className="h-8 w-8 text-primary" />,
+        title: "High Accuracy",
+        description: "99% disease detection rate"
+    },
+    {
+        icon: <Globe className="h-8 w-8 text-primary" />,
+        title: "24/7 Available",
+        description: "Access anytime, anywhere"
+    },
+    {
+        icon: <BrainCircuit className="h-8 w-8 text-primary" />,
+        title: "AI Powered",
+        description: "Latest machine learning models"
+    }
+]
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === "hero-image");
@@ -108,8 +144,53 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Articles Section */}
+        {/* How It Works Section */}
         <section className="w-full py-12 md:py-24 lg:py-32 bg-background">
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center">
+              <div className="space-y-2">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">How It Works</h2>
+                <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+                  Get professional plant disease diagnosis in three simple steps using our AI-powered platform
+                </p>
+              </div>
+            </div>
+            <div className="mx-auto grid max-w-5xl items-center gap-6 py-12 lg:grid-cols-3 lg:gap-12">
+              {howItWorksSteps.map((step, index) => (
+                <Card key={index} className="bg-secondary/20 border-none shadow-lg">
+                  <CardHeader className="items-center text-center">
+                    <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-background shadow-md">
+                      {step.icon}
+                    </div>
+                    <CardTitle>
+                      <span className="mr-2 inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-bold">
+                        {index + 1}
+                      </span>
+                      {step.title}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-center text-muted-foreground">{step.description}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 md:grid-cols-3">
+                {features.map((feature, index) => (
+                    <div key={index} className="flex flex-col items-center text-center">
+                        <div className="mb-2">
+                            {feature.icon}
+                        </div>
+                        <h3 className="text-lg font-bold">{feature.title}</h3>
+                        <p className="text-muted-foreground text-sm">{feature.description}</p>
+                    </div>
+                ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Articles Section */}
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/20">
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
