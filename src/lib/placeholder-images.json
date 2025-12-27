@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Lush green leaves with water droplets, signifying health and nature.",
+      "imageUrl": "https://images.unsplash.com/photo-1525498128493-380d1990a112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbiUyMGxlYXZlc3xlbnwwfHx8fDE3NjY3Mzc4MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green leaves"
+    },
+    {
+      "id": "benefit-ai",
+      "description": "A close-up of a leaf being scanned by a futuristic light.",
+      "imageUrl": "https://images.unsplash.com/photo-1693307299095-6d4476785264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWNobm9sb2d5JTIwYWdyaWN1bHR1cmV8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology agriculture"
+    },
+    {
+      "id": "benefit-library",
+      "description": "An open book with illustrations of different plants and leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1755443433380-9371a2117dd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxib3RhbnklMjBib29rfGVufDB8fHx8MTc2Njg0NzI3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "botany book"
+    },
+    {
+      "id": "benefit-articles",
+      "description": "A person writing in a notebook in a green field.",
+      "imageUrl": "https://images.unsplash.com/photo-1758522964581-a60c3e87a44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuYXR1cmUlMjB3cml0aW5nfGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature writing"
+    },
+    {
+      "id": "article-sustainable-farming",
+      "description": "A vibrant field with various crops growing under a sunny sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1661328992560-55256f06bdad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGZhcm18ZW58MHx8fHwxNzY2ODQ3MjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable farm"
+    },
+    {
+      "id": "article-pest-control",
+      "description": "A ladybug on a green leaf, representing natural pest control.",
+      "imageUrl": "https://images.unsplash.com/photo-1595885972231-4c2079581391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFkeWJ1ZyUyMGxlYWZ8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ladybug leaf"
+    },
+    {
+      "id": "article-soil-health",
+      "description": "Hands holding rich, dark soil.",
+      "imageUrl": "https://images.unsplash.com/photo-1756361947263-23a22ec2f7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyaWNoJTIwc29pbHxlbnwwfHx8fDE3NjY3NDU2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rich soil"
+    },
+    {
+      "id": "disease-apple-scab",
+      "description": "An apple leaf showing characteristic dark, scabby spots.",
+      "imageUrl": "https://images.unsplash.com/photo-1749414417866-a76fd626a97e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlzZWFzZWQlMjBsZWFmfGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diseased leaf"
+    },
+    {
+      "id": "disease-tomato-blight",
+      "description": "A tomato plant with leaves that have yellowing and brown spots, indicative of blight.",
+      "imageUrl": "https://images.unsplash.com/photo-1648822825892-ee88e97bdd34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0b21hdG8lMjBibGlnaHR8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomato blight"
+    },
+    {
+      "id": "disease-powdery-mildew",
+      "description": "A leaf covered in a white, powdery substance, which is a symptom of powdery mildew.",
+      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "powdery mildew"
+    }
+  ]
 }

@@ -1,3 +1,153 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, Bot, BookOpen, Newspaper } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { articles } from "@/lib/mock-data";
+
+const benefits = [
+  {
+    icon: <Bot className="h-8 w-8 text-primary" />,
+    title: "AI-Powered Diagnosis",
+    description: "Snap a photo of a leaf and our AI will identify the plant, detect diseases, and suggest effective remedies.",
+    imageUrlId: "benefit-ai",
+  },
+  {
+    icon: <BookOpen className="h-8 w-8 text-primary" />,
+    title: "Vast Disease Library",
+    description: "Browse our extensive, searchable library to learn about various plant diseases, their symptoms, and prevention methods.",
+    imageUrlId: "benefit-library",
+  },
+  {
+    icon: <Newspaper className="h-8 w-8 text-primary" />,
+    title: "Expert Articles",
+    description: "Read articles on sustainable farming, disease prevention, and soil health to cultivate a thriving garden.",
+    imageUrlId: "benefit-articles",
+  },
+];
+
 export default function Home() {
-  return <></>;
+  const heroImage = PlaceHolderImages.find(p => p.id === "hero-image");
+  const latestArticles = articles.slice(0, 3);
+
+  return (
+    <div className="flex flex-col min-h-[calc(100vh-4rem)]">
+      <main className="flex-1">
+        {/* Hero Section */}
+        <section className="relative w-full py-24 md:py-32 lg:py-40">
+          {heroImage && (
+            <Image
+              src={heroImage.imageUrl}
+              alt={heroImage.description}
+              fill
+              className="object-cover object-center"
+              priority
+              data-ai-hint={heroImage.imageHint}
+            />
+          )}
+          <div className="absolute inset-0 bg-background/50" />
+          <div className="container relative px-4 md:px-6 text-center text-card-foreground">
+            <div className="mx-auto max-w-3xl space-y-4">
+              <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl text-shadow-lg">
+                Healthier Plants, Heartier Harvests
+              </h1>
+              <p className="text-lg md:text-xl">
+                AyuVan helps you diagnose plant diseases instantly. Just upload a photo of a leaf to get started.
+              </p>
+              <div className="flex justify-center">
+                <Link href="/diagnose">
+                  <Button size="lg">
+                    Diagnose Your Plant <ArrowRight className="ml-2 h-5 w-5" />
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Benefits Section */}
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-background">
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center">
+              <div className="space-y-2">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Why Choose AyuVan?</h2>
+                <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+                  We provide modern tools and timeless knowledge to help your plants thrive.
+                </p>
+              </div>
+            </div>
+            <div className="mx-auto grid max-w-5xl items-start gap-8 py-12 sm:grid-cols-1 md:grid-cols-3">
+              {benefits.map((benefit, index) => {
+                const benefitImage = PlaceHolderImages.find(p => p.id === benefit.imageUrlId);
+                return (
+                  <Card key={index} className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <CardHeader className="items-center">
+                      <div className="mb-4 rounded-full bg-accent/20 p-4">
+                        {benefit.icon}
+                      </div>
+                      <CardTitle className="font-headline text-2xl">{benefit.title}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="text-center">
+                      <p className="text-muted-foreground">{benefit.description}</p>
+                    </CardContent>
+                  </Card>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Articles Section */}
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center">
+              <div className="space-y-2">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">From Our Journal</h2>
+                <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+                  Explore tips and insights on sustainable agriculture and plant care.
+                </p>
+              </div>
+            </div>
+            <div className="mx-auto grid gap-8 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+              {latestArticles.map((article) => {
+                const articleImage = PlaceHolderImages.find(p => p.id === article.imageUrlId);
+                return (
+                  <Link href={`/articles/${article.slug}`} key={article.slug}>
+                    <Card className="overflow-hidden h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                      {articleImage && (
+                         <Image
+                           src={articleImage.imageUrl}
+                           alt={article.title}
+                           width={600}
+                           height={400}
+                           className="w-full h-48 object-cover"
+                           data-ai-hint={articleImage.imageHint}
+                         />
+                      )}
+                      <CardHeader>
+                        <CardTitle className="font-headline text-xl">{article.title}</CardTitle>
+                        <CardDescription>{article.excerpt}</CardDescription>
+                      </CardHeader>
+                      <CardContent>
+                         <span className="text-sm font-medium text-primary hover:underline">Read Article</span>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                );
+              })}
+            </div>
+             <div className="text-center">
+                <Link href="/articles">
+                    <Button variant="outline">
+                        View All Articles <ArrowRight className="ml-2 h-5 w-5" />
+                    </Button>
+                </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
 }
