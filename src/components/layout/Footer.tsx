@@ -18,12 +18,12 @@ export function Footer() {
           {/* About Section */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
             <h3 className="font-headline text-3xl font-extrabold tracking-tight text-white">AYUVAN</h3>
+            <div className="flex items-center gap-2 text-sm text-white/90">
+                Made with <Heart className="h-4 w-4 text-red-500 fill-current" /> by aayush_xid_su
+            </div>
             <p className="text-sm text-primary-foreground/90">
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
             </p>
-             <div className="flex items-center gap-2 text-sm text-white/90 pt-4">
-                Made with <Heart className="h-4 w-4 text-red-500 fill-current" /> by aayush_xid_su
-            </div>
             <p className="text-xs text-primary-foreground/90 pt-4">
               © 2024 AYUVAN. All rights reserved
             </p>
@@ -62,6 +62,12 @@ export function Footer() {
 
         <div className="mt-12 border-t border-white/20 pt-8">
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
+                <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white">
+                    <Link href="#" className="hover:text-white/80">DPA</Link>
+                    <Link href="#" className="hover:text-white/80">T&C</Link>
+                    <Link href="#" className="hover:text-white/80">IMPRINT</Link>
+                    <Link href="#" className="hover:text-white/80">DATA PRIVACY</Link>
+                </div>
                 <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
                     {socialLinks.map(link => (
                         <Link href={link.href} key={link.name} className="flex items-center gap-1 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:text-white/80">
@@ -69,21 +75,8 @@ export function Footer() {
                         </Link>
                     ))}
                 </div>
-                 <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white">
-                    <Link href="#" className="hover:text-white/80">DPA</Link>
-                    <Link href="#" className="hover:text-white/80">T&C</Link>
-                    <Link href="#" className="hover:text-white/80">IMPRINT</Link>
-                    <Link href="#" className="hover:text-white/80">DATA PRIVACY</Link>
-                </div>
             </div>
         </div>
-
-        <div className="mt-12 text-center">
-            <span className="font-headline text-8xl font-black text-white/10 tracking-widest md:text-9xl">
-                AYUVAN
-            </span>
-        </div>
-
       </div>
     </footer>
   );
