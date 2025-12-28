@@ -1046,7 +1046,7 @@ export function Footer() {
           {/* About Section */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
             <h3 className="font-headline text-3xl font-extrabold tracking-tight text-white">AYUVAN</h3>
-            <MadeWithLove />
+            <div><MadeWithLove /></div>
             <p className="text-sm text-primary-foreground/90">
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
             </p>
