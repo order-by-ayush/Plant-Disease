@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 
 export default function AuthorPage() {
-  const authorImageUrl = "/author/ayush-das.jpg"; // Path to your image in the public folder
+  const authorImageUrl = "/authors/ayush-das.jpg"; // Path to your image in the public folder
   const githubUrl = "https://github.com/aayush-xid-su";
 
   return (
