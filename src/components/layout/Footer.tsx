@@ -600,6 +600,55 @@ function PartnershipDialog() {
   );
 }
 
+function SponsorshipDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">Sponsorship</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">Sponsorship</DialogTitle>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+            <p>At present, <strong>AYUVAN</strong> is an indigenously developed platform that has <strong>not sought, accepted, or received any form of sponsorship, financial funding, grants, endorsements, or monetary support</strong> from individuals, private organizations, government bodies, academic institutions, or third-party entities.</p>
+            <p>All research, development, and implementation efforts related to AYUVAN have been carried out <strong>independently</strong>, without external financial influence. This ensures that every technical, architectural, and strategic decision is guided solely by <strong>engineering integrity, ethical responsibility, and user trust</strong>.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">Commitment to Independence & Transparency</h2>
+            <p>Maintaining independence enables AYUVAN to:</p>
+            <ul>
+              <li>Uphold responsible and privacy-first AI design principles</li>
+              <li>Avoid conflicts of interest or external influence</li>
+              <li>Retain full control over technology direction and data governance</li>
+              <li>Deliver unbiased and reliable plant disease detection and advisory insights</li>
+            </ul>
+            <p>This independence is a foundational principle of AYUVAN and reflects our commitment to <strong>transparency, accountability, and farmer-centric trust</strong>.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">Future Sponsorships or Funding</h2>
+            <p>If, in the future, AYUVAN considers engaging in sponsorships, grants, or financial collaborations, such engagements will be:</p>
+            <ul>
+              <li>Clearly and publicly disclosed through official website and documentation</li>
+              <li>Carefully evaluated for alignment with applicable laws, ethical standards, and platform values</li>
+              <li>Structured to ensure that user privacy, data control, and technical independence remain uncompromised</li>
+            </ul>
+            <p>Any future sponsorship or funding will be accepted only if it supports AYUVAN’s mission to promote <strong>sustainable agriculture and responsible AI innovation</strong>.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">Our Assurance</h2>
+            <p>Users, partners, and stakeholders are assured that AYUVAN:</p>
+            <ul>
+              <li>Does not contain sponsored content or paid endorsements</li>
+              <li>Does not promote biased or financially influenced recommendations</li>
+              <li>Operates without hidden influence in its AI outputs, research, or communications</li>
+            </ul>
+            <p>For AYUVAN, transparency is not a feature—it is a <strong>core operating principle</strong>.</p>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -643,7 +692,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li><OurStoryDialog /></li>
               <li><PartnershipDialog /></li>
-              <li><Link href="#" className="text-white hover:text-white/80">Sponsorship</Link></li>
+              <li><SponsorshipDialog /></li>
             </ul>
           </div>
 
