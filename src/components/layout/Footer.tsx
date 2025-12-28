@@ -649,6 +649,220 @@ function SponsorshipDialog() {
   );
 }
 
+function DPADialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">DPA</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">DATA PROCESSING AGREEMENT (DPA)</DialogTitle>
+          <p className="text-sm text-muted-foreground">© 2026 AYUVAN. All Rights Reserved.</p>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+            <h2 className="text-xl font-bold">Compliance Framework</h2>
+            <p>This Data Processing Agreement (“Agreement”) is drafted in compliance with:</p>
+            <ul>
+              <li><strong>Digital Personal Data Protection Act, 2023 (India)</strong></li>
+              <li><strong>Information Technology Act, 2000</strong></li>
+              <li><strong>Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011</strong></li>
+              <li><strong>CERT-In Directions, 2022</strong></li>
+              <li>Principles aligned with <strong>GDPR Article 28</strong> (globally recognized data processing standards)</li>
+            </ul>
+            <p>This Agreement governs the processing of personal data by <strong>AYUVAN</strong> in its capacity as a <strong>Data Processor</strong>, acting on behalf of the <strong>Data Fiduciary (Controller)</strong>.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">1. Definitions</h2>
+            <p>For the purposes of this Agreement:</p>
+            <ol>
+              <li><strong>“Data Principal”</strong> means the natural person to whom personal data relates.</li>
+              <li><strong>“Data Fiduciary” / “Controller”</strong> means the individual or entity determining the purpose and means of processing personal data.</li>
+              <li><strong>“Data Processor”</strong> means <strong>AYUVAN</strong>, which processes personal data solely on documented instructions of the Controller.</li>
+              <li><strong>“Personal Data”</strong> means any digital data relating to an identifiable individual as defined under the DPDP Act, 2023.</li>
+              <li><strong>“Processing”</strong> includes collection, analysis, inference, storage, transmission, modification, or deletion of data.</li>
+              <li><strong>“Applicable Law”</strong> includes all Indian data protection, cybersecurity, and information technology laws.</li>
+            </ol>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">2. Purpose and Scope of Processing</h2>
+            <h3 className="text-lg font-semibold mt-2">2.1 Purpose</h3>
+            <p>AYUVAN shall process personal data solely for the purpose of providing AI-based plant health services, including:</p>
+            <ul>
+              <li>Plant disease detection from leaf images</li>
+              <li>AI-driven diagnosis and classification of crop diseases</li>
+              <li>Generation of disease confidence scores and reports</li>
+              <li>Remedy, prevention, and crop-care recommendations</li>
+              <li>Model performance improvement <strong>only where explicit consent is provided</strong></li>
+            </ul>
+            <p>AYUVAN does <strong>not</strong> use data for advertising, profiling, or non-agricultural surveillance.</p>
+            <h3 className="text-lg font-semibold mt-2">2.2 Scope of Data Processed</h3>
+            <p>Depending on usage, processed data may include:</p>
+            <ul>
+              <li>Uploaded images of plant leaves or crops</li>
+              <li>Non-identifiable visual patterns and disease markers</li>
+              <li>Device, browser, or session metadata (for security and performance)</li>
+              <li>System logs for diagnostics, auditing, and compliance</li>
+            </ul>
+            <p>AYUVAN does <strong>not intentionally collect biometric, identity, or sensitive personal data</strong> unrelated to plant analysis.</p>
+            <h3 className="text-lg font-semibold mt-2">2.3 Duration of Processing</h3>
+            <p>This Agreement remains valid for the entire duration of the service relationship between the Controller and AYUVAN.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">3. Categories of Data Subjects</h2>
+            <p>Processing may involve data relating to:</p>
+            <ul>
+              <li>Farmers and agricultural professionals</li>
+              <li>Gardeners and individual users</li>
+              <li>Researchers, testers, or demo users (where applicable)</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">4. Location of Processing</h2>
+            <p>Personal data is processed:</p>
+            <ul>
+              <li><strong>Within India</strong>, and/or</li>
+              <li><strong>Locally on the user’s device</strong> (edge or on-device inference where supported)</li>
+            </ul>
+            <p>Cross-border data transfer shall <strong>not occur</strong> unless:</p>
+            <ul>
+              <li>Explicit written consent is provided by the Controller</li>
+              <li>Adequate safeguards are implemented in accordance with Applicable Law</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">5. Technical and Organisational Measures (TOMs)</h2>
+            <p>AYUVAN implements industry-standard security measures to protect data.</p>
+            <h3 className="text-lg font-semibold mt-2">5.1 Confidentiality</h3>
+            <ul>
+              <li>Role-Based Access Control (RBAC)</li>
+              <li>Secure authentication mechanisms</li>
+              <li>Confidentiality obligations for authorized personnel</li>
+              <li>Access logging and audit trails</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">5.2 Integrity & Security</h3>
+            <ul>
+              <li>TLS 1.2+ encryption for data in transit</li>
+              <li>Secure APIs and validated endpoints</li>
+              <li>Protection against unauthorized access and tampering</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">5.3 Availability</h3>
+            <ul>
+              <li>Secure and resilient infrastructure</li>
+              <li>Firewalls and intrusion prevention systems</li>
+              <li>Incident response and recovery mechanisms</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">5.4 Data Minimisation</h3>
+            <ul>
+              <li>No storage of images unless operationally required</li>
+              <li>Preference for real-time inference</li>
+              <li>Use of anonymized or non-identifiable data wherever possible</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">5.5 On-Device Processing</h3>
+            <p>Where supported:</p>
+            <ul>
+              <li>Images remain on the user’s device</li>
+              <li>No cloud upload by default</li>
+              <li>Zero persistent storage unless explicitly enabled</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">6. Rights of the Controller (Data Fiduciary)</h2>
+            <p>The Controller has the right to:</p>
+            <ul>
+              <li>Request access to stored data (if any)</li>
+              <li>Request correction or deletion</li>
+              <li>Restrict or cease processing</li>
+              <li>Request security and compliance documentation</li>
+            </ul>
+            <p>AYUVAN shall act only on lawful, documented instructions.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">7. Sub-Processing</h2>
+            <p>AYUVAN may engage sub-processors only with documented approval from the Controller.</p>
+            <p>Approved sub-processors may include:</p>
+            <ul>
+              <li>Indian cloud infrastructure providers</li>
+              <li>Indian data centers</li>
+              <li>Internal AYUVAN computing systems</li>
+            </ul>
+            <p>No foreign sub-processor shall be engaged without explicit written consent.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">8. Data Breach Notification</h2>
+            <p>In the event of a personal data breach, AYUVAN shall:</p>
+            <ul>
+              <li>Notify the Controller without undue delay</li>
+              <li>Provide details of impact and mitigation measures</li>
+              <li>Notify <strong>CERT-In within 6 hours</strong>, where applicable</li>
+              <li>Cooperate fully in investigation and remediation</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">9. Controller Instructions</h2>
+            <p>AYUVAN:</p>
+            <ul>
+              <li>Processes data strictly under documented instructions</li>
+              <li>Shall inform the Controller if any instruction violates Applicable Law</li>
+              <li>Maintains internal processing records</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">10. Data Deletion & Return</h2>
+            <p>Upon termination or request:</p>
+            <ul>
+              <li>All personal data shall be deleted or securely returned</li>
+              <li>Backups shall be purged within a reasonable timeframe</li>
+              <li>Training datasets shall be retained <strong>only with explicit written consent</strong></li>
+              <li>Proof of deletion may be provided upon request</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">11. Liability & Compliance</h2>
+            <p>Both parties agree to comply with Applicable Law.</p>
+            <h3 className="text-lg font-semibold mt-2">Processor Liability (AYUVAN)</h3>
+            <p>AYUVAN shall be liable for:</p>
+            <ul>
+              <li>Breaches caused by negligence</li>
+              <li>Failure to implement agreed security measures</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">Controller Liability</h3>
+            <p>The Controller is responsible for:</p>
+            <ul>
+              <li>Lawful collection of data</li>
+              <li>Obtaining valid consent</li>
+              <li>Accuracy and legality of instructions</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">12. Term, Termination, and Validity</h2>
+            <p>This Agreement remains effective until:</p>
+            <ul>
+              <li>The service relationship ends</li>
+              <li>All personal data is deleted or returned</li>
+              <li>Legal obligations are fulfilled</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">Annex A — Technical and Organisational Measures (TOMs)</h2>
+            <h3 className="text-lg font-semibold mt-2">1. Physical Security</h3>
+            <ul>
+              <li>Access-controlled environments</li>
+              <li>Secure devices and infrastructure</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">2. Network & Infrastructure Security</h3>
+            <ul>
+              <li>Zero-trust administrative controls</li>
+              <li>Encrypted communication channels</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">3. Data Processing Security</h3>
+            <ul>
+              <li>Isolated AI inference environments</li>
+              <li>Sandboxed model testing</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">4. Disaster Recovery</h3>
+            <ul>
+              <li>High-availability architecture</li>
+              <li>Incident response and recovery protocols</li>
+            </ul>
+            <hr className="my-4"/>
+            <p>© 2026 AYUVAN</p>
+            <p><strong>Built for sustainable agriculture. Designed for trust. Powered by responsible AI.</strong></p>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -710,7 +924,7 @@ export function Footer() {
         <div className="mt-12 border-t border-white/20 pt-8">
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
                 <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white">
-                    <Link href="#" className="hover:text-white/80">DPA</Link>
+                    <DPADialog />
                     <Link href="#" className="hover:text-white/80">T&C</Link>
                     <Link href="#" className="hover:text-white/80">IMPRINT</Link>
                     <Link href="#" className="hover:text-white/80">DATA PRIVACY</Link>
