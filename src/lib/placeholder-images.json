@@ -39,7 +39,7 @@
     {
       "id": "article-pest-control",
       "description": "A ladybug on a green leaf, representing natural pest control.",
-      "imageUrl": "https://images.unsplash.com/photo-1595885972231-4c2079581391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFkeWJ1ZyUyMGxlYWZ8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1595885972231-4c2079581391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFkeWJ1ZyUyMGxlYWZ8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "ladybug leaf"
     },
     {
@@ -71,6 +71,18 @@
       "description": "A portrait of Ayush Das.",
       "imageUrl": "https://images.unsplash.com/photo-1607031542107-f6f46b5d54e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjY4ODE2NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man portrait"
+    },
+    {
+      "id": "article-companion-planting",
+      "description": "Marigold flowers next to tomato plants, an example of companion planting.",
+      "imageUrl": "https://images.unsplash.com/photo-1617933932740-065842011348?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXJpZ29sZCUyMHRvbWF0b3xlbnwwfHx8fDE3NjY4ODIyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marigold tomato"
+    },
+    {
+      "id": "article-watering",
+      "description": "A person watering a small plant with a watering can.",
+      "imageUrl": "https://images.unsplash.com/photo-1423784346385-c1d4dac9893a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXRlcmluZyUyMHBsYW50fGVufDB8fHx8MTc2Njg4MjMyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "watering plant"
     }
   ]
 }

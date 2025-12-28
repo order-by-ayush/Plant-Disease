@@ -114,4 +114,41 @@ export const articles = [
       </ul>
     `,
   },
+  {
+    slug: "companion-planting-guide",
+    title: "A Beginner's Guide to Companion Planting",
+    excerpt: "Unlock the secrets of companion planting to create a healthier, more productive garden ecosystem.",
+    author: "Maria Green",
+    date: "2024-06-01",
+    imageUrlId: "article-companion-planting",
+    content: `
+      <p>Companion planting is the practice of growing different plants together for their mutual benefit. Some plants can help deter pests, others can improve soil health, and some can even enhance the flavor of their neighbors. It's a fantastic way to create a more resilient and self-sustaining garden.</p>
+      <h3 class="font-headline text-2xl mt-6 mb-2">Classic Companions</h3>
+      <ul>
+        <li><strong>Tomatoes and Basil:</strong> Basil is known to repel tomato hornworms and whiteflies. Many gardeners also swear it improves the tomato's flavor.</li>
+        <li><strong>Marigolds:</strong> The scent of marigolds deters many pests, including nematodes in the soil, making them a great companion for almost any vegetable.</li>
+        <li><strong>The Three Sisters:</strong> A traditional Native American planting method of corn, beans, and squash. The corn provides a trellis for the beans, the beans fix nitrogen in the soil, and the large squash leaves shade the ground, preventing weeds.</li>
+      </ul>
+      <p>Start small by introducing a few companion plants into your garden beds and observe the results. It's a journey of discovery that can lead to a more vibrant and healthy garden.</p>
+    `
+  },
+  {
+    slug: "watering-101",
+    title: "Watering Wisely: How to Hydrate Your Plants",
+    excerpt: "Master the art of watering. Learn when, how much, and how often to water your plants to prevent common issues.",
+    author: "Alex Fields",
+    date: "2024-06-05",
+    imageUrlId: "article-watering",
+    content: `
+      <p>Proper watering is one of the most critical aspects of plant care, yet it's often misunderstood. Both overwatering and underwatering can lead to serious problems, from root rot to stunted growth.</p>
+      <h3 class="font-headline text-2xl mt-6 mb-2">Best Practices for Watering</h3>
+      <ul>
+        <li><strong>Water Deeply, Not Frequently:</strong> Encourage deep root growth by watering thoroughly and then allowing the soil to dry out partially before watering again. A light sprinkle every day does more harm than good.</li>
+        <li><strong>Water the Soil, Not the Leaves:</strong> Wet foliage, especially overnight, can encourage fungal diseases like powdery mildew and blight. Use a soaker hose or water at the base of the plant.</li>
+        <li><strong>Check the Soil:</strong> The best way to know if your plants need water is to check. Stick your finger about an inch or two into the soil. If it's dry, it's time to water.</li>
+        <li><strong>Water in the Morning:</strong> Watering in the morning gives the plant time to absorb the moisture before the heat of the day and allows any wet foliage to dry, reducing disease risk.</li>
+      </ul>
+      <p>By following these simple rules, you can ensure your plants get the hydration they need to thrive without the risks associated with improper watering techniques.</p>
+    `
+  }
 ];
