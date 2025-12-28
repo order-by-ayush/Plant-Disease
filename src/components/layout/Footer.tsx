@@ -426,6 +426,27 @@ function TermsOfServiceDialog() {
   );
 }
 
+function ContactDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">Contact</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">Contact Us – AYUVAN</DialogTitle>
+        </DialogHeader>
+        <div className="prose prose-sm dark:prose-invert max-w-none">
+            <p>For inquiries, support, partnerships, or official communication, please reach out to us using the details below:</p>
+            <p><strong>Email:</strong> <a href="mailto:aayushxidsu.11am@gmail.com">aayushxidsu.11am@gmail.com</a></p>
+            <p><strong>Phone:</strong> +91 78940 38559</p>
+            <p>We aim to respond to all legitimate queries in a timely and professional manner.</p>
+        </div>
+      </DialogContent>
+    </Dialog>
+  )
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -459,7 +480,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li><PrivacyPolicyDialog /></li>
               <li><TermsOfServiceDialog /></li>
-              <li><Link href="/#contact" className="text-white hover:text-white/80">Contact</Link></li>
+              <li><ContactDialog /></li>
             </ul>
           </div>
 
@@ -505,5 +526,3 @@ export function Footer() {
     </footer>
   );
 }
-
-    
