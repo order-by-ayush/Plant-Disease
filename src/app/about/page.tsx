@@ -9,9 +9,39 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function AboutPage() {
   const missionImage = PlaceHolderImages.find(p => p.id === "mission-image");
+  const heroImage = PlaceHolderImages.find(p => p.id === "hero-image");
+
 
   return (
     <div className="bg-background text-foreground min-h-[calc(100vh-4rem)]">
+      <section className="w-full py-12 md:py-24 lg:py-32">
+          <div className="container grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-24">
+            {heroImage && (
+              <div className="relative h-96 w-full overflow-hidden rounded-2xl">
+                <Image
+                  src={heroImage.imageUrl}
+                  alt={heroImage.description}
+                  fill
+                  className="rounded-lg object-cover"
+                  data-ai-hint={heroImage.imageHint}
+                />
+              </div>
+            )}
+            <div className="space-y-6">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">What is AyuVan?</h2>
+              <p className="text-lg text-muted-foreground">
+                AyuVan is an AI-powered plant health intelligence platform that transforms ordinary leaf images into actionable insights.
+              </p>
+              <p className="text-muted-foreground">
+                The name “AYUVAN” draws inspiration from Indian philosophical roots—symbolizing life, growth, and vitality. It reflects a simple yet powerful idea: healthy plants are the foundation of healthy ecosystems, resilient farmers, and a sustainable future.
+              </p>
+              <p className="text-muted-foreground">
+                By combining trained computer vision models with agricultural knowledge, AyuVan enables early detection of plant diseases, identification of symptoms, confidence-based diagnosis from leaf images, and preventive guidance, all while prioritizing accessibility, transparency, and responsible AI usage.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/20">
           <div className="container grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-24">
             <div className="space-y-6">
