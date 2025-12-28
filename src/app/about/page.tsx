@@ -1,85 +1,79 @@
 import Image from "next/image";
+import Link from "next/link";
+import { Github, Linkedin, Twitter, Instagram } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Bot, BookOpen, Leaf } from "lucide-react";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
+import { Separator } from "@/components/ui/separator";
 
 export default function AboutPage() {
-  const aboutImage = PlaceHolderImages.find((p) => p.id === "benefit-ai");
+  const authorImage = PlaceHolderImages.find((p) => p.id === "author-profile");
 
   return (
-    <div className="bg-background text-foreground">
-      <div className="container mx-auto px-4 py-12 md:px-6 lg:py-24">
-        <div className="grid gap-12 md:grid-cols-2">
-          <div className="space-y-6">
-            <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl">
-              About AyuVan
-            </h1>
-            <p className="text-lg text-muted-foreground">
-              AyuVan is dedicated to revolutionizing plant care through accessible technology. We believe that everyone, from hobbyist gardeners to professional farmers, deserves the tools to cultivate healthier plants and ensure heartier harvests.
-            </p>
-            <p className="text-muted-foreground">
-              Our journey began with a simple idea: what if we could use the power of artificial intelligence to instantly diagnose plant diseases? This question led to the creation of our core feature—an AI-powered diagnosis tool that identifies issues from a single photograph of a leaf.
-            </p>
-             <p className="text-muted-foreground">
-              We are a team of technologists, botanists, and nature enthusiasts committed to building a platform that is not only powerful but also easy to use. We are constantly working to expand our knowledge base and improve our AI to provide you with the most accurate and helpful information possible.
-            </p>
-          </div>
-          <div className="relative h-80 w-full overflow-hidden rounded-lg md:h-full">
-            {aboutImage && (
-              <Image
-                src={aboutImage.imageUrl}
-                alt="AI technology in agriculture"
-                fill
-                className="object-cover"
-                data-ai-hint={aboutImage.imageHint}
-              />
-            )}
-          </div>
-        </div>
-        
-        <div className="mt-16 text-center md:mt-24">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Our Mission</h2>
-            <p className="mx-auto mt-4 max-w-3xl text-lg text-muted-foreground">
-                To empower growers with intelligent, data-driven insights that promote sustainable agriculture and protect plant life.
-            </p>
-        </div>
+    <div className="bg-background text-foreground min-h-[calc(100vh-4rem)]">
+      <div className="container mx-auto max-w-5xl px-4 py-12 md:px-6 lg:py-24">
+        <Card className="p-6 md:p-8 lg:p-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+            {/* Left Column: Profile */}
+            <div className="flex flex-col items-center text-center md:col-span-1">
+              {authorImage && (
+                 <div className="relative h-40 w-40 mb-4">
+                    <Image
+                      src={authorImage.imageUrl}
+                      alt="Ayush Das"
+                      width={160}
+                      height={160}
+                      className="rounded-full object-cover border-4 border-primary/20 shadow-lg"
+                      data-ai-hint={authorImage.imageHint}
+                    />
+                 </div>
+              )}
+              <h2 className="text-3xl font-bold text-primary">Ayush Das</h2>
+              <p className="text-muted-foreground mt-1">Cybersecurity Enthusiast</p>
+              <div className="flex space-x-4 mt-4">
+                <Link href="#" className="text-muted-foreground hover:text-primary">
+                  <Github className="h-6 w-6" />
+                </Link>
+                <Link href="#" className="text-muted-foreground hover:text-primary">
+                  <Linkedin className="h-6 w-6" />
+                </Link>
+                <Link href="#" className="text-muted-foreground hover:text-primary">
+                  <Twitter className="h-6 w-6" />
+                </Link>
+                <Link href="#" className="text-muted-foreground hover:text-primary">
+                  <Instagram className="h-6 w-6" />
+                </Link>
+              </div>
+            </div>
 
-        <div className="mt-16 grid gap-8 md:grid-cols-3 md:mt-24">
-            <Card className="text-center">
-                <CardHeader>
-                    <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20">
-                        <Bot className="h-6 w-6 text-primary" />
-                    </div>
-                    <CardTitle className="font-headline text-xl mt-4">AI-Powered Insights</CardTitle>
-                </CardHeader>
-                <CardContent>
-                    <p className="text-muted-foreground">We leverage cutting-edge AI to provide instant, accurate plant disease diagnoses.</p>
-                </CardContent>
-            </Card>
-             <Card className="text-center">
-                <CardHeader>
-                    <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20">
-                        <BookOpen className="h-6 w-6 text-primary" />
-                    </div>
-                    <CardTitle className="font-headline text-xl mt-4">Comprehensive Knowledge</CardTitle>
-                </CardHeader>
-                <CardContent>
-                    <p className="text-muted-foreground">Our extensive library offers in-depth information on diseases and treatments.</p>
-                </CardContent>
-            </Card>
-             <Card className="text-center">
-                <CardHeader>
-                    <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent/20">
-                        <Leaf className="h-6 w-6 text-primary" />
-                    </div>
-                    <CardTitle className="font-headline text-xl mt-4">Sustainable Growth</CardTitle>
-                </CardHeader>
-                <CardContent>
-                    <p className="text-muted-foreground">We promote eco-friendly practices for a healthier planet and a better harvest.</p>
-                </CardContent>
-            </Card>
-        </div>
-
+            {/* Right Column: Bio */}
+            <div className="md:col-span-2">
+              <div className="mb-6">
+                <h1 className="font-headline text-4xl font-bold">About the Author</h1>
+                <Separator className="my-2 bg-primary h-0.5 w-24"/>
+              </div>
+              <div className="prose prose-lg max-w-none text-muted-foreground prose-a:text-primary prose-a:font-semibold hover:prose-a:underline prose-strong:text-foreground">
+                <p>
+                  <Link href="#">Ayush Das</Link> is an independent technologist and cybersecurity enthusiast from India, with a strong foundation in cybersecurity, computer vision, and applied AI systems, his work focuses on building practical, privacy-aware technologies that address real-world security and trust challenges.
+                </p>
+                <p>
+                  Driven by a deep interest in ethical hacking, OSINT, and defensive security, <Link href="#">Ayush</Link> combines hands-on technical expertise with responsible design principles to create systems that are both powerful and transparent.
+                </p>
+                
+                <h3 className="font-headline text-2xl mt-8 mb-4 !text-foreground">Technical Background & Expertise</h3>
+                <p>
+                  <Link href="#">Ayush's</Link> technical journey spans across multiple domains, including:
+                </p>
+                <ul className="!mt-4 space-y-1">
+                  <li>Cybersecurity (Offensive & Defensive Techniques)</li>
+                  <li>AI & Computer Vision Systems</li>
+                  <li>Deepfake & Synthetic Media Detection</li>
+                  <li>Network Security & Traffic Analysis</li>
+                  <li>OSINT & Reconnaissance Tooling</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </Card>
       </div>
     </div>
   );
