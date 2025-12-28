@@ -11,12 +11,21 @@ export const diseases = [
       "Infected leaves may become twisted and puckered.",
       "Fruit lesions become dark, corky, and cracked.",
     ],
+    commonCauses: [
+        "Fungus (Venturia inaequalis) overwintering on infected fallen leaves and fruit.",
+        "Cool, wet spring weather (60-75°F / 15-24°C) which promotes spore release.",
+        "Poor air circulation in the tree canopy, which keeps leaves wet for extended periods."
+    ],
     prevention: [
       "Choose resistant varieties when planting.",
       "Rake and destroy fallen leaves in autumn to reduce overwintering fungus.",
       "Prune trees to improve air circulation, which helps leaves dry faster.",
-      "Apply fungicides from bud break until mid-summer.",
     ],
+    treatment: [
+        "Fungicides are most effective when applied preventatively. Recommended for severe cases.",
+        "Apply fungicides containing captan, sulfur, or myclobutanil.",
+        "Follow label instructions carefully, starting from bud break and continuing through the rainy season."
+    ]
   },
   {
     id: "tomato-blight",
@@ -30,12 +39,24 @@ export const diseases = [
       "Stems can become brittle and break.",
       "Fruit develops large, firm, brown, greasy-looking lesions.",
     ],
+    commonCauses: [
+        "The water mold Phytophthora infestans.",
+        "Cool, moist conditions (60-70°F / 15-21°C) with high humidity or frequent rain.",
+        "Spores can travel long distances on the wind.",
+        "Infected potato tubers or volunteer tomato plants from the previous season."
+    ],
     prevention: [
       "Plant certified disease-free seeds and plants.",
       "Ensure good spacing between plants for air circulation.",
       "Water at the base of the plant to keep foliage dry.",
       "Monitor weather forecasts; apply preventative fungicides before cool, wet periods.",
     ],
+    treatment: [
+        "Once established, late blight is very difficult to control. Act quickly.",
+        "Remove and destroy infected plants immediately. Do not compost them.",
+        "Apply targeted fungicides containing copper, chlorothalonil, or mancozeb.",
+        "Alternate fungicides to prevent resistance."
+    ]
   },
   {
     id: "powdery-mildew",
@@ -48,12 +69,24 @@ export const diseases = [
       "Infected leaves may turn yellow and drop prematurely.",
       "Distorted shoot growth and flowers.",
     ],
+    commonCauses: [
+        "Various species of fungi that thrive in both high humidity and dry conditions.",
+        "Poor air circulation and crowded planting.",
+        "Shady conditions can encourage its development.",
+        "Spores are spread by wind."
+    ],
     prevention: [
       "Provide good air circulation by not overcrowding plants.",
       "Avoid overhead watering to reduce humidity.",
       "Plant in sunny locations, as mildew often thrives in shade.",
-      "Horticultural oils, neem oil, and potassium bicarbonate-based sprays can be effective.",
+      "Choose resistant plant varieties whenever possible."
     ],
+    treatment: [
+        "Spray with horticultural oils, neem oil, or potassium bicarbonate-based solutions.",
+        "A solution of 1 part milk to 9 parts water can be an effective preventative spray.",
+        "For severe infections, fungicides containing sulfur or myclobutanil can be used.",
+        "Remove and destroy heavily infected leaves to reduce spread."
+    ]
   },
 ];
 

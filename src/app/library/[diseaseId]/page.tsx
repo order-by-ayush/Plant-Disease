@@ -65,12 +65,36 @@ export default function DiseaseDetailPage({ params }: Props) {
             </Card>
             <Card>
                 <CardHeader>
-                    <CardTitle className="font-headline text-2xl">Prevention & Control</CardTitle>
+                    <CardTitle className="font-headline text-2xl">Common Causes</CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <ul className="list-disc list-inside space-y-2">
+                        {disease.commonCauses.map((cause, index) => (
+                            <li key={index}>{cause}</li>
+                        ))}
+                    </ul>
+                </CardContent>
+            </Card>
+             <Card>
+                <CardHeader>
+                    <CardTitle className="font-headline text-2xl">Prevention</CardTitle>
                 </CardHeader>
                 <CardContent>
                     <ul className="list-disc list-inside space-y-2">
                         {disease.prevention.map((tip, index) => (
                             <li key={index}>{tip}</li>
+                        ))}
+                    </ul>
+                </CardContent>
+            </Card>
+             <Card>
+                <CardHeader>
+                    <CardTitle className="font-headline text-2xl">Treatment</CardTitle>
+                </CardHeader>
+                <CardContent>
+                     <ul className="list-disc list-inside space-y-2">
+                        {disease.treatment.map((step, index) => (
+                            <li key={index}>{step}</li>
                         ))}
                     </ul>
                 </CardContent>
