@@ -9,7 +9,7 @@
     {
       "id": "mission-image",
       "description": "Close-up of ripe tomatoes on the vine.",
-      "imageUrl": "https://images.unsplash.com/photo-1598512752271-33f913a58312?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0b21hdG9lc3xlbnwwfHx8fDE3MTc4NDg2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1561136594-7247da069ef7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaXBlJTIwdG9tYXRvZXN8ZW58MHx8fHwxNzE3ODQ4NjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "ripe tomatoes"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "article-sustainable-farming",
       "description": "A vibrant field with various crops growing under a sunny sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1661328992560-55256f06bdad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGZhcm18ZW58MHx8fHwxNzY2ODQ3MjcyfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1661328992560-55256f06bdad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGZhcm18ZW58MHx8fHwxNzY2ODQ3MjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sustainable farm"
     },
     {
@@ -45,13 +45,13 @@
     {
       "id": "article-soil-health",
       "description": "Hands holding rich, dark soil.",
-      "imageUrl": "https://images.unsplash.com/photo-1756361947263-23a22ec2f7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyaWNoJTIwc29pbHxlbnwwfHx8fDE3NjY3NDU2NDh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1756361947263-23a22ec2f7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyaWNoJTIwc29pbHxlbnwwfHx8fDE3NjY3NDU2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "rich soil"
     },
     {
       "id": "disease-apple-scab",
       "description": "An apple leaf showing characteristic dark, scabby spots.",
-      "imageUrl": "https://images.unsplash.com/photo-1570999990861-12b23617e912?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://images.unsplash.com/photo-1621345432197-27a3c3f9a7c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcHBsZSUyMGRpc2Vhc2V8ZW58MHx8fHwxNzY5MDI2NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "diseased leaf"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "disease-powdery-mildew",
       "description": "A leaf covered in a white, powdery substance, which is a symptom of powdery mildew.",
-      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "powdery mildew"
     },
     {
@@ -81,37 +81,37 @@
     {
       "id": "disease-black-spot",
       "description": "A rose leaf with distinct black spots and a yellowing halo.",
-      "imageUrl": "https://images.unsplash.com/photo-1688647902035-43c2193d582b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHNwb3QlMjByb3NlfGVufDB8fHx8MTc2Njg4MjQzNHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1688647902035-43c2193d582b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHNwb3QlMjByb3NlfGVufDB8fHx8MTc2Njg4MjQzNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black spot rose"
     },
     {
       "id": "disease-corn-rust",
       "description": "A corn leaf showing cinnamon-brown pustules of common rust.",
-      "imageUrl": "https://images.unsplash.com/photo-1629892528796-c179044fceb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwcnVzdHxlbnwwfHx8fDE3NjY4ODI0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1629892528796-c179044fceb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwcnVzdHxlbnwwfHx8fDE3NjY4ODI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "corn rust"
     },
     {
       "id": "disease-grape-black-rot",
       "description": "A bunch of grapes with some berries shriveled and black from black rot disease.",
-      "imageUrl": "https://images.unsplash.com/photo-1601699702288-3619934c7c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmFwZSUyMGRpc2Vhc2V8ZW58MHx8fHwxNzY2ODgyNDM0fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601699702288-3619934c7c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmFwZSUyMGRpc2Vhc2V8ZW58MHx8fHwxNzY2ODgyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "grape disease"
     },
     {
       "id": "disease-peach-leaf-curl",
       "description": "A peach tree branch with leaves that are thickened, curled, and reddish.",
-      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2OTAyNjY4MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2OTAyNjY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "peach leaf curl"
     },
     {
       "id": "disease-downy-mildew",
       "description": "A cucumber leaf with angular, yellow spots characteristic of downy mildew.",
-      "imageUrl": "https://images.unsplash.com/photo-1632879555627-2d1c6e13f99a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3R0ZW4lMjBsZWFmfGVufDB8fHx8MTc2Njg4MjQzNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1632879555627-2d1c6e13f99a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3R0ZW4lMjBsZWFmfGVufDB8fHx8MTc2Njg4MjQzNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "rotten leaf"
     },
     {
       "id": "disease-fire-blight",
       "description": "A pear branch with blackened, wilted leaves and a hooked shoot tip, typical of fire blight.",
-      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJlJTIwYmxpZ2h0JTIwZGlzZWFzZXxlbnwwfHx8fDE3NjkwMjY3NDF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJlJTIwYmxpZ2h0JTIwZGlzZWFzZXxlbnwwfHx8fDE3NjkwMjY3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blight disease"
     }
   ]
