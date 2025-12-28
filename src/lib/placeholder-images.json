@@ -99,19 +99,19 @@
     {
       "id": "disease-peach-leaf-curl",
       "description": "A peach tree branch with leaves that are thickened, curled, and reddish.",
-      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2OTAyNjY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/free-photo/selective-focus-shot-tree-branch_181624-26681.jpg?t=st=1766948008~exp=1766951608~hmac=2f6a5e9391ba5031d7de5c8054ffc3194b6c36181697eaf73042cedd9d023f87&w=1480",
       "imageHint": "peach leaf curl"
     },
     {
       "id": "disease-downy-mildew",
       "description": "A cucumber leaf with angular, yellow spots characteristic of downy mildew.",
-      "imageUrl": "https://images.unsplash.com/photo-1632879555627-2d1c6e13f99a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3R0ZW4lMjBsZWFmfGVufDB8fHx8MTc2Njg4MjQzNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/free-photo/beautiful-bicolor-plant-details_23-2149362176.jpg?t=st=1766948106~exp=1766951706~hmac=7b874b61ec718bbf2a79244e65e06690b1db1081f59c55a9cea741ddabc124a5&w=1480",
       "imageHint": "rotten leaf"
     },
     {
       "id": "disease-fire-blight",
       "description": "A pear branch with blackened, wilted leaves and a hooked shoot tip, typical of fire blight.",
-      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJlJTIwYmxpZ2h0JTIwZGlzZWFzZXxlbnwwfHx8fDE3NjkwMjY3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/free-photo/arrangement-with-basket-red-apples_23-2148262645.jpg?t=st=1766948232~exp=1766951832~hmac=a72c923e6022bc00fa596561e90858e17293986d3bf759282feac7c2b48d3398&w=1480",
       "imageHint": "blight disease"
     }
   ]
