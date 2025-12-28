@@ -130,7 +130,7 @@ export default function Home() {
               {benefits.map((benefit, index) => {
                 const benefitImage = PlaceHolderImages.find(p => p.id === benefit.imageUrlId);
                 return (
-                  <Card key={index} className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                  <Card key={index} className="h-full transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <CardHeader className="items-center">
                       <div className="mb-4 rounded-full bg-accent/20 p-4">
                         {benefit.icon}
@@ -274,7 +274,7 @@ export default function Home() {
                 const articleImage = PlaceHolderImages.find(p => p.id === article.imageUrlId);
                 return (
                   <Link href={`/articles/${article.slug}`} key={article.slug}>
-                    <Card className="overflow-hidden h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <Card className="overflow-hidden h-full transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
                       {articleImage && (
                          <Image
                            src={articleImage.imageUrl}

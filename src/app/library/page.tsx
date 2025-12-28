@@ -46,7 +46,7 @@ export default function LibraryPage() {
             const diseaseImage = PlaceHolderImages.find(p => p.id === disease.imageUrlId);
             return (
               <Link href={`/library/${disease.id}`} key={disease.id}>
-                <Card className="h-full overflow-hidden transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                <Card className="h-full overflow-hidden transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
                   {diseaseImage && (
                     <Image
                       src={diseaseImage.imageUrl}

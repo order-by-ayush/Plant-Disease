@@ -28,7 +28,7 @@ export default function ArticlesPage() {
 
           return (
             <Link href={`/articles/${article.slug}`} key={article.slug}>
-              <Card className="h-full overflow-hidden transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+              <Card className="h-full overflow-hidden transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
                 {articleImage && (
                   <Image
                     src={articleImage.imageUrl}
