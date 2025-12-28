@@ -210,6 +210,222 @@ function PrivacyPolicyDialog() {
   );
 }
 
+function TermsOfServiceDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">Terms of Service</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">Terms & Conditions – AYUVAN</DialogTitle>
+          <p className="text-sm text-muted-foreground">Last Updated: 1 January 2026</p>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+            <p>Welcome to <strong>AYUVAN</strong> (“Platform”, “Company”, “We”, “Us”, “Our”). By accessing, browsing, or using our website, applications, tools, APIs, or services (“Services”), you (“User”, “You”) agree to be bound by these Terms & Conditions. If you do not agree, you must immediately discontinue use of the Services.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">1. General Provisions</h2>
+            <h3 className="text-lg font-semibold mt-2">1.1 Scope of Services</h3>
+            <p>These Terms govern your access to and use of AYUVAN, including but not limited to:</p>
+            <ul>
+              <li>AI-based plant and leaf disease detection</li>
+              <li>Image analysis, diagnosis, and confidence scoring</li>
+              <li>Disease library, articles, and educational content</li>
+              <li>Dashboards, APIs, tools, documentation, and related services</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">1.2 Legal Nature</h3>
+            <p>These Terms constitute a legally binding agreement under the <strong>Indian Contract Act, 1872</strong>.</p>
+            <h3 className="text-lg font-semibold mt-2">1.3 Eligibility</h3>
+            <p>By using the Services, you confirm that:</p>
+            <ul>
+              <li>You are at least <strong>18 years of age</strong></li>
+              <li>You are legally competent to enter into a contract</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">1.4 Platform Rights</h3>
+            <p>AYUVAN reserves the right to modify, restrict, suspend, or discontinue any part of the Services at any time, temporarily or permanently, without liability.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">2. Definitions</h2>
+            <ul>
+              <li><strong>“Platform / Services”</strong>: AYUVAN’s website, AI models, detection systems, APIs, tools, and documentation</li>
+              <li><strong>“User”</strong>: Any individual or entity accessing or using the Services</li>
+              <li><strong>“Content”</strong>: Images or other data uploaded by Users</li>
+              <li><strong>“AI Output”</strong>: AI-generated diagnosis, disease classification, confidence score, or recommendations</li>
+              <li><strong>“Personal Data”</strong>: As defined under the Digital Personal Data Protection Act, 2023</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">3. Service Availability & Support</h2>
+            <h3 className="text-lg font-semibold mt-2">3.1 Availability</h3>
+            <p>AYUVAN strives to provide reliable access but does not guarantee uninterrupted, continuous, or error-free operation.</p>
+            <h3 className="text-lg font-semibold mt-2">3.2 Service Interruptions</h3>
+            <p>Services may be unavailable due to:</p>
+            <ul>
+              <li>Maintenance or system upgrades</li>
+              <li>Network or infrastructure failures</li>
+              <li>Force majeure events</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">3.3 No Liability for Downtime</h3>
+            <p>AYUVAN shall not be liable for service interruptions caused by:</p>
+            <ul>
+              <li>Internet or device failures</li>
+              <li>User infrastructure</li>
+              <li>Third-party service providers</li>
+              <li>Cyber incidents beyond reasonable control</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">4. User Responsibilities & Lawful Use</h2>
+            <h3 className="text-lg font-semibold mt-2">4.1 User Obligations</h3>
+            <p>Users are solely responsible for ensuring that:</p>
+            <ul>
+              <li>Uploaded images are lawfully obtained</li>
+              <li>All required permissions and consents are secured</li>
+              <li>Platform usage complies with applicable laws</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">4.2 Prohibited Content</h3>
+            <p>Users must not upload or process:</p>
+            <ul>
+              <li>Images without lawful authority</li>
+              <li>Illegal, abusive, or harmful content</li>
+              <li>Content violating privacy, intellectual property, or other legal rights</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">4.3 No Verification Obligation</h3>
+            <p>AYUVAN does not verify ownership, legality, or consent related to user-uploaded content.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">5. AI Diagnosis & Output Disclaimer</h2>
+            <h3 className="text-lg font-semibold mt-2">5.1 Nature of AI Outputs</h3>
+            <p>AI Outputs are generated using probabilistic machine learning models.</p>
+            <h3 className="text-lg font-semibold mt-2">5.2 Limitations</h3>
+            <p>AI Outputs:</p>
+            <ul>
+              <li>May contain inaccuracies or errors</li>
+              <li>Are informational and advisory in nature</li>
+              <li>Do <strong>not</strong> constitute professional agricultural, scientific, or legal advice</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">5.3 User Responsibility</h3>
+            <p>Final interpretation, verification, and decision-making based on AI Outputs rest entirely with the User.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">6. Payments & Pricing (If Applicable)</h2>
+            <h3 className="text-lg font-semibold mt-2">6.1 Paid Features</h3>
+            <p>Certain features or usage limits may be paid or subscription-based.</p>
+            <h3 className="text-lg font-semibold mt-2">6.2 Pricing Changes</h3>
+            <p>Prices may change at any time and may include applicable taxes.</p>
+            <h3 className="text-lg font-semibold mt-2">6.3 Refund Policy</h3>
+            <p>Payments are non-refundable unless required by applicable law.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">7. Intellectual Property Rights</h2>
+            <h3 className="text-lg font-semibold mt-2">7.1 Ownership</h3>
+            <p>All platform components, including AI models, algorithms, datasets, UI/UX, branding, and documentation, are the intellectual property of AYUVAN unless otherwise stated.</p>
+            <h3 className="text-lg font-semibold mt-2">7.2 License</h3>
+            <p>Users are granted a limited, non-exclusive, non-transferable, and revocable license to use the Services.</p>
+            <h3 className="text-lg font-semibold mt-2">7.3 Restrictions</h3>
+            <p>Users shall not:</p>
+            <ul>
+              <li>Reverse engineer, decompile, or tamper with the Platform</li>
+              <li>Resell, redistribute, or sublicense the Services</li>
+              <li>Claim ownership over AI models or platform outputs</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">8. Prohibited Uses</h2>
+            <p>Users shall not use the Platform for:</p>
+            <ul>
+              <li>Misuse or manipulation of agricultural data</li>
+              <li>Misrepresentation of AI Outputs as guaranteed or certified results</li>
+              <li>Fraudulent, misleading, or unlawful activities</li>
+              <li>Any activity prohibited under Indian law</li>
+            </ul>
+            <p>Violation may result in immediate suspension or termination.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">9. Data & Privacy</h2>
+            <h3 className="text-lg font-semibold mt-2">9.1 Privacy Policy</h3>
+            <p>All data processing is governed by the AYUVAN Privacy Policy.</p>
+            <h3 className="text-lg font-semibold mt-2">9.2 Content Ownership</h3>
+            <p>AYUVAN does not claim ownership over user-uploaded images.</p>
+            <h3 className="text-lg font-semibold mt-2">9.3 Limited Processing</h3>
+            <p>Uploaded content is processed solely for plant disease detection and system improvement, following privacy-by-design principles.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">10. Confidentiality</h2>
+            <p>Users agree not to disclose or misuse confidential or proprietary information related to the Platform, AI models, or Services.</p>
+            <p>Confidentiality obligations survive termination.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">11. Termination</h2>
+            <h3 className="text-lg font-semibold mt-2">11.1 Termination by AYUVAN</h3>
+            <p>AYUVAN may suspend or terminate access:</p>
+            <ul>
+              <li>For violation of these Terms</li>
+              <li>For misuse or unlawful activity</li>
+              <li>At its sole discretion, with or without notice</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">11.2 Termination by User</h3>
+            <p>Users may stop using the Services at any time.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">12. Post-Termination Obligations</h2>
+            <p>Upon termination:</p>
+            <ul>
+              <li>All access rights cease immediately</li>
+              <li>API keys or credentials must be deleted</li>
+              <li>Outstanding legal obligations survive termination</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">13. Comprehensive Limitation of Liability & Disclaimer</h2>
+            <p>To the maximum extent permitted by law, <strong>AYUVAN</strong>, including its creator, developers, contributors, maintainers, advisors, AI models, datasets, and associated parties, shall not be liable for any loss, damage, or consequence arising from:</p>
+            <ul>
+              <li>Use or misuse of the Platform or Services</li>
+              <li>Reliance on AI-generated diagnoses or recommendations</li>
+              <li>Inaccurate, incomplete, delayed, or misleading outputs</li>
+              <li>Crop loss, financial loss, or productivity impact</li>
+              <li>User-uploaded content without lawful consent</li>
+              <li>Third-party service failures or cyber incidents</li>
+              <li>User-side negligence or misconfiguration</li>
+            </ul>
+            <p>All Services are provided <strong>“AS IS” and “AS AVAILABLE”</strong>, without warranties of any kind.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">14. Indemnification</h2>
+            <p>Users agree to indemnify, defend, and hold harmless AYUVAN and its associated parties from any claims or liabilities arising from:</p>
+            <ul>
+              <li>User content</li>
+              <li>Violation of applicable laws</li>
+              <li>Breach of these Terms</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">15. Modification of Terms Without Prior Notice</h2>
+            <p>AYUVAN reserves the unconditional right to modify, amend, or replace these Terms or related policies at any time without prior notice.</p>
+            <p>Changes take effect immediately upon publication. Continued use constitutes acceptance.</p>
+            <p>Users are responsible for reviewing updates periodically.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">16. Dispute Resolution</h2>
+            <h3 className="text-lg font-semibold mt-2">16.1 Amicable Resolution</h3>
+            <p>Parties shall first attempt to resolve disputes amicably.</p>
+            <h3 className="text-lg font-semibold mt-2">16.2 Arbitration</h3>
+            <p>Unresolved disputes shall be settled by arbitration under the <strong>Arbitration and Conciliation Act, 1996</strong>.</p>
+            <ul>
+              <li><strong>Seat:</strong> New Delhi, India</li>
+              <li><strong>Language:</strong> English</li>
+            </ul>
+            <h3 className="text-lg font-semibold mt-2">16.3 Jurisdiction</h3>
+            <p>Courts at <strong>New Delhi, India</strong> shall have exclusive jurisdiction.</p>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">17. Governing Law</h2>
+            <p>These Terms are governed by:</p>
+            <ul>
+              <li>Indian Contract Act, 1872</li>
+              <li>Information Technology Act, 2000</li>
+              <li>Digital Personal Data Protection Act, 2023</li>
+            </ul>
+            <hr className="my-4"/>
+            <h2 className="text-xl font-bold">18. Final Provisions</h2>
+            <h3 className="text-lg font-semibold mt-2">18.1 Severability</h3>
+            <p>If any provision is held invalid, remaining provisions remain enforceable.</p>
+            <h3 className="text-lg font-semibold mt-2">18.2 Waiver</h3>
+            <p>Failure to enforce any right shall not constitute a waiver.</p>
+            <h3 className="text-lg font-semibold mt-2">18.3 Entire Agreement</h3>
+            <p>These Terms constitute the entire agreement between the User and AYUVAN.</p>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -242,7 +458,7 @@ export function Footer() {
             <h4 className="font-semibold uppercase tracking-wider text-sm text-white/90">Quick Links</h4>
             <ul className="space-y-2 text-sm">
               <li><PrivacyPolicyDialog /></li>
-              <li><Link href="#" className="text-white hover:text-white/80">Terms of Service</Link></li>
+              <li><TermsOfServiceDialog /></li>
               <li><Link href="/#contact" className="text-white hover:text-white/80">Contact</Link></li>
             </ul>
           </div>
