@@ -19,7 +19,8 @@ export default function AuthorPage() {
                 <Image
                   src={authorImageUrl}
                   alt="Ayush Das"
-                  fill
+                  width={160}
+                  height={160}
                   className="rounded-full object-cover border-4 border-primary/20 shadow-lg"
                 />
               </div>
