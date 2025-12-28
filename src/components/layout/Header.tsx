@@ -52,8 +52,8 @@ export function Header() {
         </nav>
 
         <div className="flex flex-1 items-center justify-end space-x-4">
-          <Link href="/diagnose">
-            <Button>Get Started</Button>
+          <Link href="/about">
+            <Button>Author</Button>
           </Link>
 
           {/* Mobile Navigation */}
