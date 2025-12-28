@@ -52,7 +52,7 @@ export function Header() {
         </nav>
 
         <div className="flex flex-1 items-center justify-end space-x-4">
-          <Link href="/about">
+          <Link href="/author">
             <Button>Author</Button>
           </Link>
 

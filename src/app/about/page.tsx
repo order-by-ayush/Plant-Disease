@@ -1,80 +1,81 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Github, Linkedin, Twitter, Instagram } from "lucide-react";
+import { ArrowRight, Bot, BookOpen, Newspaper, Camera, Stethoscope, Target, BrainCircuit, Globe, Leaf, Mail, Phone, MapPin } from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Card } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
+
 
 export default function AboutPage() {
-  const authorImage = PlaceHolderImages.find((p) => p.id === "author-profile");
+  const missionImage = PlaceHolderImages.find(p => p.id === "mission-image");
 
   return (
     <div className="bg-background text-foreground min-h-[calc(100vh-4rem)]">
-      <div className="container mx-auto max-w-5xl px-4 py-12 md:px-6 lg:py-24">
-        <Card className="p-6 md:p-8 lg:p-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-            {/* Left Column: Profile */}
-            <div className="flex flex-col items-center text-center md:col-span-1">
-              {authorImage && (
-                 <div className="relative h-40 w-40 mb-4">
-                    <Image
-                      src={authorImage.imageUrl}
-                      alt="Ayush Das"
-                      width={160}
-                      height={160}
-                      className="rounded-full object-cover border-4 border-primary/20 shadow-lg"
-                      data-ai-hint={authorImage.imageHint}
-                    />
-                 </div>
-              )}
-              <h2 className="text-3xl font-bold text-primary">Ayush Das</h2>
-              <p className="text-muted-foreground mt-1">Cybersecurity Enthusiast</p>
-              <div className="flex space-x-4 mt-4">
-                <Link href="#" className="text-muted-foreground hover:text-primary">
-                  <Github className="h-6 w-6" />
-                </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
-                  <Linkedin className="h-6 w-6" />
-                </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
-                  <Twitter className="h-6 w-6" />
-                </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
-                  <Instagram className="h-6 w-6" />
-                </Link>
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-secondary/20">
+          <div className="container grid items-center gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-24">
+            <div className="space-y-6">
+              <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Our Mission</h2>
+              <p className="text-lg text-muted-foreground">
+                Empowering farmers with intelligent, accessible, and affordable technology for early crop disease detection.
+              </p>
+              <p className="text-muted-foreground">
+                Our mission is to empower farmers with intelligent, accessible, and affordable technology that enables early detection of tomato crop diseases. By combining deep learning and mobile technology, we aim to improve agricultural productivity, reduce crop loss, and support sustainable farming through innovation in AI-driven plant health monitoring.
+              </p>
+              <p className="text-muted-foreground">
+                We strive to bridge the gap between modern technology and traditional agriculture by making advanced disease detection tools available to everyone. Our solution focuses on usability, accuracy, and real-world impact to assist farmers in making timely and informed decisions.
+              </p>
+              <div className="grid grid-cols-3 gap-4 text-center">
+                <div>
+                  <h3 className="text-3xl font-bold text-primary">99%</h3>
+                  <p className="text-sm font-medium text-muted-foreground">Accuracy Rate</p>
+                </div>
+                <div>
+                  <h3 className="text-3xl font-bold text-primary">24/7</h3>
+                  <p className="text-sm font-medium text-muted-foreground">Available</p>
+                </div>
+                <div>
+                  <h3 className="text-3xl font-bold text-primary">Global</h3>
+                  <p className="text-sm font-medium text-muted-foreground">Access</p>
+                </div>
               </div>
             </div>
+            <div className="relative">
+              <div className="relative h-96 w-full overflow-hidden rounded-2xl bg-accent/10 p-4">
+                {missionImage && (
+                  <Image
+                    src={missionImage.imageUrl}
+                    alt={missionImage.description}
+                    fill
+                    className="rounded-lg object-cover"
+                    data-ai-hint={missionImage.imageHint}
+                  />
+                )}
+                 <div className="absolute top-4 right-4 flex items-center gap-2 rounded-full bg-background/80 px-3 py-1.5 text-sm font-medium text-foreground shadow-lg backdrop-blur-sm">
+                  <span className="relative flex h-3 w-3">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                  </span>
+                  AI Monitoring
+                </div>
 
-            {/* Right Column: Bio */}
-            <div className="md:col-span-2">
-              <div className="mb-6">
-                <h1 className="font-headline text-4xl font-bold">About the Author</h1>
-                <Separator className="my-2 bg-primary h-0.5 w-24"/>
-              </div>
-              <div className="prose prose-lg max-w-none text-muted-foreground prose-a:text-primary prose-a:font-semibold hover:prose-a:underline prose-strong:text-foreground">
-                <p>
-                  <Link href="#">Ayush Das</Link> is an independent technologist and cybersecurity enthusiast from India, with a strong foundation in cybersecurity, computer vision, and applied AI systems, his work focuses on building practical, privacy-aware technologies that address real-world security and trust challenges.
-                </p>
-                <p>
-                  Driven by a deep interest in ethical hacking, OSINT, and defensive security, <Link href="#">Ayush</Link> combines hands-on technical expertise with responsible design principles to create systems that are both powerful and transparent.
-                </p>
+                <div className="absolute bottom-4 left-4 rounded-lg bg-background/80 px-4 py-3 text-sm text-foreground shadow-lg backdrop-blur-sm">
+                  <p className="font-bold">Early Detection</p>
+                  <p className="text-xs text-muted-foreground">Disease Prevention</p>
+                  <div className="mt-2 h-1 w-full rounded-full bg-muted">
+                    <div className="h-1 w-3/4 rounded-full bg-primary"></div>
+                  </div>
+                </div>
                 
-                <h3 className="font-headline text-2xl mt-8 mb-4 !text-foreground">Technical Background & Expertise</h3>
-                <p>
-                  <Link href="#">Ayush's</Link> technical journey spans across multiple domains, including:
-                </p>
-                <ul className="!mt-4 space-y-1">
-                  <li>Cybersecurity (Offensive & Defensive Techniques)</li>
-                  <li>AI & Computer Vision Systems</li>
-                  <li>Deepfake & Synthetic Media Detection</li>
-                  <li>Network Security & Traffic Analysis</li>
-                  <li>OSINT & Reconnaissance Tooling</li>
-                </ul>
+                <div className="absolute top-4 left-4 flex gap-1.5">
+                    <div className="h-3 w-3 rounded-full bg-red-500"></div>
+                    <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
+                    <div className="h-3 w-3 rounded-full bg-green-500"></div>
+                </div>
               </div>
             </div>
           </div>
-        </Card>
-      </div>
+        </section>
     </div>
   );
 }
