@@ -863,6 +863,142 @@ function DPADialog() {
   );
 }
 
+function ImprintDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">IMPRINT</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">IMPRINT (LEGAL NOTICE)</DialogTitle>
+           <p className="text-sm text-muted-foreground">© 2026 AYUVAN. All Rights Reserved.</p>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+
+            <h2 className="text-xl font-bold">Legal Compliance Statement</h2>
+            <p>This Imprint (“Legal Notice”) is published in compliance with the following laws and regulations of India:</p>
+            <ul>
+              <li>Sections <strong>65A & 65B</strong> of the <strong>Information Technology Act, 2000</strong></li>
+              <li>Rule <strong>3(1)</strong> of the <strong>Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021</strong></li>
+              <li><strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong></li>
+              <li><strong>Indian Contract Act, 1872</strong></li>
+              <li>Applicable agricultural, commercial, cybersecurity, and digital compliance requirements in India</li>
+            </ul>
+            <p>This notice provides legally mandated information regarding the ownership, operation, and responsible entities behind <strong>AYUVAN</strong>.</p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">1. Service Provider Information</h2>
+            <ul>
+              <li><strong>Platform Name:</strong> AYUVAN</li>
+              <li><strong>Nature of Platform:</strong> AI-Based Plant Disease Detection & Crop Health Intelligence</li>
+              <li><strong>Primary Use Case:</strong> Early detection of plant diseases using AI-powered image analysis</li>
+              <li><strong>Registered Jurisdiction:</strong> India</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">2. Contact Information</h2>
+            <ul>
+              <li><strong>Official Contact Email:</strong> 📧 <a href="mailto:aayushxidsu.11am@gmail.com">aayushxidsu.11am@gmail.com</a></li>
+              <li><strong>Contact Number (Optional):</strong> 📞 +91 7894038559</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">3. Authorized Representative</h2>
+            <ul>
+              <li><strong>Name:</strong> Ayush Das</li>
+              <li><strong>Designation:</strong> Founder & Creator, AYUVAN</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">4. Data Protection & Grievance Officer</h2>
+            <p>In compliance with the <strong>Information Technology Act, 2000</strong> and the <strong>Digital Personal Data Protection Act, 2023</strong>, AYUVAN has designated the following contact for data protection and grievance redressal:</p>
+            <ul>
+              <li><strong>Grievance & Data Protection Contact:</strong> 📧 <a href="mailto:aayushxidsu.11am@gmail.com">aayushxidsu.11am@gmail.com</a></li>
+            </ul>
+            <p>All data-related concerns, complaints, or lawful requests shall be addressed through the above channel.</p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">5. Platform Description</h2>
+            <p>AYUVAN provides AI-driven agricultural intelligence services, including:</p>
+            <ul>
+              <li>Plant disease detection using leaf and crop images</li>
+              <li>AI-based disease classification and confidence scoring</li>
+              <li>Preventive care and remedy suggestions</li>
+              <li>Disease knowledge base and agricultural articles</li>
+              <li>Privacy-first, real-time, and optionally on-device AI processing</li>
+            </ul>
+            <p>The platform is designed to support <strong>farmers, gardeners, researchers, and agri-tech stakeholders</strong>, with a focus on <strong>sustainable farming and crop loss reduction</strong>.</p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">6. Regulatory Compliance Statement</h2>
+            <p>AYUVAN operates in accordance with applicable Indian laws, including but not limited to:</p>
+            <ul>
+              <li>Information Technology Act, 2000 and IT Amendment Act, 2008</li>
+              <li>IT (Reasonable Security Practices & Sensitive Personal Data) Rules, 2011</li>
+              <li>CERT-In Cybersecurity Directions, 2022</li>
+              <li>Digital Personal Data Protection Act, 2023</li>
+              <li>Indian Evidence Act, 1872 (Electronic Records – Section 65B)</li>
+              <li>Indian Contract Act, 1872</li>
+            </ul>
+            <p>AYUVAN does <strong>not knowingly host, process, or distribute illegal, misleading, or harmful content</strong>.</p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">7. Liability Disclaimer</h2>
+            <p>While reasonable technical and operational measures are taken, AYUVAN assumes no liability for:</p>
+            <ul>
+              <li>Errors, inaccuracies, or limitations in AI-generated disease predictions</li>
+              <li>Crop loss or agricultural outcomes based solely on AI suggestions</li>
+              <li>Temporary service disruptions or technical issues</li>
+              <li>Misuse of the platform by users or third parties</li>
+              <li>Decisions made without professional agricultural consultation</li>
+            </ul>
+            <p>AI-generated outputs are <strong>informational and assistive in nature</strong> and must <strong>not be treated as certified agricultural, legal, or scientific advice</strong>.</p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">8. Copyright & Intellectual Property</h2>
+            <p>Unless explicitly stated otherwise:</p>
+            <ul>
+              <li>All software, AI models, datasets (excluding public/open datasets), algorithms, UI designs, documentation, and branding are the <strong>exclusive intellectual property of AYUVAN</strong></li>
+              <li>Unauthorized copying, reproduction, scraping, reverse engineering, or redistribution is strictly prohibited</li>
+              <li>Third-party tools, datasets, and libraries remain the property of their respective owners and are governed by their licenses</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">9. Dispute Resolution & Jurisdiction</h2>
+            <p>All disputes arising out of or related to the use of AYUVAN shall be governed by the <strong>laws of India</strong>.</p>
+            <ul>
+              <li><strong>Exclusive Jurisdiction:</strong> Courts of Odisha, India</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">10. Contact for Legal Notices</h2>
+            <p>All legal notices, compliance communications, or official correspondence shall be sent to:</p>
+            <p>📧 <strong>Email:</strong> <a href="mailto:aayushxidsu.11am@gmail.com">aayushxidsu.11am@gmail.com</a></p>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">11. Publication Scope</h2>
+            <p>This Imprint applies to:</p>
+            <ul>
+              <li>AYUVAN Website</li>
+              <li>AYUVAN Web and Mobile Applications</li>
+              <li>AYUVAN APIs, Documentation, and Knowledge Resources</li>
+            </ul>
+            <hr className="my-4"/>
+
+            <h2 className="text-xl font-bold">12. Final Note</h2>
+            <p>This Imprint may be updated periodically to reflect changes in legal, regulatory, or operational requirements. Continued use of the AYUVAN platform constitutes acceptance of the updated Legal Notice.</p>
+            <hr className="my-4"/>
+            <h3 className="font-headline text-lg">AYUVAN</h3>
+            <p><strong>Empowering sustainable agriculture through responsible AI.</strong></p>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -925,8 +1061,8 @@ export function Footer() {
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
                 <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-white">
                     <DPADialog />
-                    <Link href="#" className="hover:text-white/80">T&C</Link>
-                    <Link href="#" className="hover:text-white/80">IMPRINT</Link>
+                    <TermsOfServiceDialog />
+                    <ImprintDialog />
                     <Link href="#" className="hover:text-white/80">DATA PRIVACY</Link>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
