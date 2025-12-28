@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Github, Instagram, Linkedin, Twitter, ArrowRight, Heart, X } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogClose } from "@/components/ui/dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -1009,6 +1009,27 @@ function ImprintDialog() {
   );
 }
 
+function MadeWithLove() {
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
+  if (!isMounted) {
+    return null;
+  }
+
+  return (
+    <div className="flex items-center gap-2 text-sm text-white/90">
+      Made with <Heart className="h-4 w-4 text-red-500 fill-current" /> by{' '}
+      <Link href="https://github.com/aayush-xid-su" target="_blank" rel="noopener noreferrer" className="hover:underline">
+        aayush_xid_su
+      </Link>
+    </div>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -1025,12 +1046,7 @@ export function Footer() {
           {/* About Section */}
           <div className="space-y-4 md:col-span-2 lg:col-span-1">
             <h3 className="font-headline text-3xl font-extrabold tracking-tight text-white">AYUVAN</h3>
-            <div className="flex items-center gap-2 text-sm text-white/90">
-                Made with <Heart className="h-4 w-4 text-red-500 fill-current" /> by{' '}
-                <Link href="https://github.com/aayush-xid-su" target="_blank" rel="noopener noreferrer" className="hover:underline">
-                    aayush_xid_su
-                </Link>
-            </div>
+            <MadeWithLove />
             <p className="text-sm text-primary-foreground/90">
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
             </p>
