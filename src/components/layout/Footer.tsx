@@ -531,6 +531,75 @@ function OurStoryDialog() {
   );
 }
 
+function PartnershipDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">Partnership</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">Partnership</DialogTitle>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+            <p><strong>AYUVAN</strong> is proud to announce that the platform has been developed in <strong>strategic partnership with Xidotic Pvt. Ltd.</strong>, a technology-driven organization focused on innovation, research, and next-generation digital solutions.</p>
+            <p>This partnership reflects a shared commitment to <strong>responsible artificial intelligence, technical excellence, and scalable system architecture</strong>, combining AYUVAN’s vision for AI-powered plant health intelligence with Xidotic Pvt. Ltd.’s engineering-driven development approach.</p>
+            <hr className="my-4" />
+
+            <h2 className="text-xl font-bold">Strengthening Agricultural Intelligence Through Collaboration</h2>
+            <p>The development of AYUVAN has been supported by Xidotic Pvt. Ltd. through technical collaboration, architectural guidance, and strategic engineering inputs. This collaboration enabled AYUVAN to be designed with a strong emphasis on:</p>
+            <ul>
+              <li>High-performance AI image analysis pipelines for plant disease detection</li>
+              <li>Reliable and efficient leaf-image processing workflows</li>
+              <li>Scalable, modular, and production-ready system architecture</li>
+              <li>Secure, privacy-first infrastructure aligned with modern data protection standards</li>
+            </ul>
+            <p>By aligning on shared technical and ethical principles, both teams worked closely to ensure that AYUVAN delivers accurate, accessible, and trustworthy plant health insights—without compromising transparency or user confidence.</p>
+            <hr className="my-4" />
+
+            <h2 className="text-xl font-bold">Shared Values, Unified Vision</h2>
+            <p>AYUVAN and Xidotic Pvt. Ltd. are united by a common philosophy that guides every stage of development:</p>
+            <ul>
+              <li>Innovation with responsibility</li>
+              <li>Privacy-by-design system architecture</li>
+              <li>Transparency in AI-assisted decision-making</li>
+              <li>Long-term, sustainable technology development</li>
+            </ul>
+            <p>This collaboration reflects the belief that AI systems designed to support agriculture must be <strong>ethical, explainable, and farmer-centric</strong>, ensuring real-world impact rather than experimental complexity.</p>
+            <hr className="my-4" />
+
+            <h2 className="text-xl font-bold">Role of Xidotic Pvt. Ltd.</h2>
+            <p>As a strategic technology partner, <strong>Xidotic Pvt. Ltd.</strong> contributed to:</p>
+            <ul>
+              <li>Platform engineering and system architecture design</li>
+              <li>Development best practices and performance optimization</li>
+              <li>Technical validation and architectural reviews</li>
+              <li>Supporting AYUVAN’s long-term scalability and deployment roadmap</li>
+            </ul>
+            <p>This partnership ensured that AYUVAN was built on <strong>enterprise-grade foundations</strong>, while retaining the flexibility required for future innovation, expanded crop coverage, and evolving agricultural challenges.</p>
+            <hr className="my-4" />
+
+            <h2 className="text-xl font-bold">Looking Forward</h2>
+            <p>The partnership between AYUVAN and Xidotic Pvt. Ltd. marks the beginning of a long-term collaboration aimed at:</p>
+            <ul>
+              <li>Advancing AI-driven plant disease detection accuracy</li>
+              <li>Expanding crop, disease, and regional coverage</li>
+              <li>Supporting research-led innovation in agri-tech and sustainable farming</li>
+              <li>Building trusted, accessible plant health intelligence solutions for farmers and institutions</li>
+            </ul>
+            <p>Together, AYUVAN and Xidotic Pvt. Ltd. are committed to shaping the future of <strong>ethical, transparent, and high-impact agricultural AI technologies</strong> that strengthen food security and sustainable farming practices.</p>
+            <hr className="my-4" />
+
+            <h2 className="text-xl font-bold">About Xidotic Pvt. Ltd.</h2>
+            <p><strong>Xidotic Pvt. Ltd.</strong> is a technology and innovation-focused organization dedicated to building scalable, research-driven digital solutions. The company supports emerging platforms through engineering expertise, system design, and strategic collaboration—helping transform innovative ideas into production-ready systems.</p>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -573,7 +642,7 @@ export function Footer() {
             <h4 className="font-semibold uppercase tracking-wider text-sm text-white/90">Company</h4>
             <ul className="space-y-2 text-sm">
               <li><OurStoryDialog /></li>
-              <li><Link href="#" className="text-white hover:text-white/80">Partnership</Link></li>
+              <li><PartnershipDialog /></li>
               <li><Link href="#" className="text-white hover:text-white/80">Sponsorship</Link></li>
             </ul>
           </div>
@@ -601,8 +670,7 @@ export function Footer() {
                     {socialLinks.map(link => (
                         <Link href={link.href} key={link.name} className="flex items-center gap-1 text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:text-white/80">
                             {link.name} <ArrowRight className="h-4 w-4"/>
-                        </Link>
-                    ))}
+                        </Link>                    ))}
                 </div>
             </div>
         </div>
