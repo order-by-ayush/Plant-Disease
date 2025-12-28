@@ -17,36 +17,96 @@ import { Skeleton } from "@/components/ui/skeleton";
 export default function DiagnosePage() {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+  const [resizedDataUrl, setResizedDataUrl] = useState<string | null>(null);
   const [result, setResult] = useState<DiagnosePlantDiseaseAndSuggestRemediesOutput | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const { toast } = useToast();
 
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  const resizeImage = (file: File): Promise<string> => {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.readAsDataURL(file);
+      reader.onload = (event) => {
+        const img = document.createElement("img");
+        img.src = event.target?.result as string;
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          const MAX_WIDTH = 800;
+          const MAX_HEIGHT = 800;
+          let width = img.width;
+          let height = img.height;
+
+          if (width > height) {
+            if (width > MAX_WIDTH) {
+              height *= MAX_WIDTH / width;
+              width = MAX_WIDTH;
+            }
+          } else {
+            if (height > MAX_HEIGHT) {
+              width *= MAX_HEIGHT / height;
+              height = MAX_HEIGHT;
+            }
+          }
+
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) {
+            return reject(new Error("Could not get canvas context"));
+          }
+          ctx.drawImage(img, 0, 0, width, height);
+          resolve(canvas.toDataURL(file.type, 0.9)); // Use JPEG with 90% quality
+        };
+        img.onerror = (error) => reject(error);
+      };
+      reader.onerror = (error) => reject(error);
+    });
+  };
+
+
+  const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const selectedFile = e.target.files?.[0];
     if (selectedFile) {
       setFile(selectedFile);
-      const reader = new FileReader();
-      reader.onloadend = () => {
-        setPreviewUrl(reader.result as string);
-      };
-      reader.readAsDataURL(selectedFile);
       setResult(null);
       setError(null);
+      
+      // Set preview URL immediately
+      const objectUrl = URL.createObjectURL(selectedFile);
+      setPreviewUrl(objectUrl);
+
+      // Resize image and set for submission
+      try {
+        const resized = await resizeImage(selectedFile);
+        setResizedDataUrl(resized);
+      } catch (err) {
+        console.error("Failed to resize image", err);
+        setError("Could not process the selected image. Please try another one.");
+        toast({
+          title: "Image Processing Failed",
+          description: "There was an error preparing your image for upload.",
+          variant: "destructive",
+        });
+      }
     }
   };
 
   const handleRemoveImage = () => {
+    if (previewUrl) {
+      URL.revokeObjectURL(previewUrl);
+    }
     setFile(null);
     setPreviewUrl(null);
+    setResizedDataUrl(null);
     setResult(null);
     setError(null);
   };
 
   const handleSubmit = async () => {
-    if (!file || !previewUrl) {
+    if (!file || !resizedDataUrl) {
       toast({
-        title: "No file selected",
+        title: "No file selected or processed",
         description: "Please select an image of a plant leaf to diagnose.",
         variant: "destructive",
       });
@@ -59,7 +119,7 @@ export default function DiagnosePage() {
 
     try {
       const diagnosisResult = await diagnosePlantDiseaseAndSuggestRemedies({
-        photoDataUri: previewUrl,
+        photoDataUri: resizedDataUrl,
       });
       setResult(diagnosisResult);
     } catch (e: any) {
@@ -142,7 +202,7 @@ export default function DiagnosePage() {
       
       {file && (
         <div className="text-center mb-8">
-          <Button size="lg" onClick={handleSubmit} disabled={isLoading}>
+          <Button size="lg" onClick={handleSubmit} disabled={isLoading || !resizedDataUrl}>
             {isLoading ? "Analyzing..." : "Diagnose Now"}
             {!isLoading && <Leaf className="ml-2 h-5 w-5" />}
           </Button>
