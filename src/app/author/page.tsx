@@ -70,6 +70,7 @@ export default function AuthorPage() {
                   <li>Deepfake & Synthetic Media Detection</li>
                   <li>Network Security & Traffic Analysis</li>
                   <li>OSINT & Reconnaissance Tooling</li>
+                  <li>Secure Web Application Development</li>
                 </ul>
               </div>
             </div>
