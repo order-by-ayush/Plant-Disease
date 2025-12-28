@@ -447,6 +447,90 @@ function ContactDialog() {
   )
 }
 
+function OurStoryDialog() {
+  return (
+    <Dialog>
+      <DialogTrigger asChild>
+        <button className="text-white hover:text-white/80">Our Story</button>
+      </DialogTrigger>
+      <DialogContent className="max-w-3xl">
+        <DialogHeader>
+          <DialogTitle className="text-2xl font-headline">Our Story – AYUVAN</DialogTitle>
+        </DialogHeader>
+        <ScrollArea className="h-[70vh] pr-6">
+          <div className="prose prose-sm dark:prose-invert max-w-none">
+            <p>In a world where agriculture sustains life, plant health often goes unnoticed until damage is already done. Crop diseases spread silently—reducing yield, increasing costs, and threatening food security. As climate change, evolving pathogens, and resource limitations reshape farming, the challenge is no longer just growing crops—but protecting them early, accurately, and sustainably.</p>
+            <p><strong>AYUVAN was created to meet this challenge.</strong></p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">The Meaning of AYUVAN</h2>
+            <p>The name <strong>“AYUVAN”</strong> draws inspiration from Indian philosophical roots—symbolizing <strong>life, growth, and vitality</strong>. It reflects a simple yet powerful idea: healthy plants are the foundation of healthy ecosystems, resilient farmers, and a sustainable future.</p>
+            <p>AYUVAN represents an intelligent system that looks beyond the surface of a leaf—interpreting patterns, symptoms, and signals to understand plant health at its earliest stage.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">The Origin</h2>
+            <p>AYUVAN is the initiative of <strong>Ayush Das</strong>, an independent technologist from India with a strong background in artificial intelligence, computer vision, and applied system design.</p>
+            <p>While exploring real-world AI applications, Ayush observed a critical gap: advanced AI technologies were rapidly evolving, yet farmers and gardeners—especially at the grassroots level—often lacked access to timely, reliable diagnostic tools. Traditional solutions were reactive, expert-dependent, or inaccessible at scale.</p>
+            <p>This insight sparked a fundamental question: <strong>What if early plant disease detection could be as simple as taking a picture?</strong></p>
+            <p>From that question, AYUVAN was born.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">The Concept of AYUVAN</h2>
+            <p>AYUVAN is built as an <strong>AI-powered plant health intelligence platform</strong> that transforms ordinary leaf images into actionable insights.</p>
+            <p>By combining trained computer vision models with agricultural knowledge, AYUVAN enables:</p>
+            <ul>
+              <li>Early detection of plant and crop diseases</li>
+              <li>Identification of visible symptoms and disease patterns</li>
+              <li>Confidence-based diagnosis from leaf images</li>
+              <li>Preventive and remedial guidance</li>
+              <li>Educational awareness through disease libraries and articles</li>
+            </ul>
+            <p>All while prioritizing <strong>accessibility, transparency, and responsible AI usage</strong>.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">MADE IN INDIA, BUILT FOR THE FIELD</h2>
+            <p>AYUVAN is proudly developed in India, with deep awareness of local agricultural challenges, farming practices, and climatic diversity.</p>
+            <p>The platform aligns with Indian digital and data protection frameworks and follows <strong>privacy-by-design</strong> principles—ensuring that technology empowers farmers without compromising trust or control.</p>
+            <p>AYUVAN stands as proof that impactful agricultural AI can be:</p>
+            <ul>
+              <li>Ethical</li>
+              <li>Farmer-centric</li>
+              <li>Technically robust</li>
+              <li>Scalable for real-world use</li>
+            </ul>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">Our Core Principles</h2>
+            <p>AYUVAN is guided by four foundational pillars:</p>
+            <h3 className="text-lg font-semibold mt-2">Early Intelligence</h3>
+            <p>AI models designed to identify plant diseases at the earliest visible stage—before damage escalates.</p>
+            <h3 className="text-lg font-semibold mt-2">Accessible Technology</h3>
+            <p>Simple, image-based diagnostics that reduce dependency on costly or delayed expert intervention.</p>
+            <h3 className="text-lg font-semibold mt-2">Responsible AI</h3>
+            <p>Transparent, advisory-driven AI that supports decision-making rather than replacing human judgment.</p>
+            <h3 className="text-lg font-semibold mt-2">Sustainable Impact</h3>
+            <p>Technology that reduces crop loss, minimizes chemical overuse, and promotes eco-conscious farming.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">The Vision Ahead</h2>
+            <p>AYUVAN is not a finished product—it is an evolving ecosystem.</p>
+            <p>The future roadmap includes:</p>
+            <ul>
+              <li>Expanded crop and disease coverage</li>
+              <li>Explainable AI for clearer diagnosis reasoning</li>
+              <li>Regional and seasonal disease intelligence</li>
+              <li>Research collaborations with agricultural institutions</li>
+              <li>Scalable tools for farmers, educators, and agri-organizations</li>
+            </ul>
+            <p>By learning from real-world data and field feedback, AYUVAN aims to shape a future where <strong>AI strengthens agriculture without distancing it from human expertise</strong>.</p>
+            <hr className="my-4" />
+            <h2 className="text-xl font-bold">Founder’s Note</h2>
+            <p>When I began building AYUVAN, my goal was never to create just another AI application.</p>
+            <p>The real question was: <strong>Can artificial intelligence help farmers act earlier, smarter, and more sustainably?</strong></p>
+            <p>Agriculture does not need opaque systems or overpromised automation—it needs trust, clarity, and timely insight. AYUVAN is my effort to bring meaningful AI into the hands of those who feed the world.</p>
+            <p>This is not the end—it is the starting point.</p>
+            <blockquote className="mt-4 border-l-2 pl-6 italic">“When technology serves life, progress becomes sustainable.” <br />— <strong>Ayush Das</strong>, Founder & Creator, <strong>AYUVAN</strong></blockquote>
+          </div>
+        </ScrollArea>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 
 export function Footer() {
   const socialLinks = [
@@ -488,7 +572,7 @@ export function Footer() {
           <div className="space-y-4">
             <h4 className="font-semibold uppercase tracking-wider text-sm text-white/90">Company</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/about" className="text-white hover:text-white/80">Our Story</Link></li>
+              <li><OurStoryDialog /></li>
               <li><Link href="#" className="text-white hover:text-white/80">Partnership</Link></li>
               <li><Link href="#" className="text-white hover:text-white/80">Sponsorship</Link></li>
             </ul>
