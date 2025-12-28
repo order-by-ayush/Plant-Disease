@@ -16,12 +16,11 @@ export default function AuthorPage() {
             {/* Left Column: Profile */}
             <div className="flex flex-col items-center text-center md:col-span-1">
               {authorImage && (
-                 <div className="relative h-40 w-40 mb-4">
+                 <div className="relative h-40 w-40 mb-4 rounded-full">
                     <Image
                       src={authorImage.imageUrl}
                       alt="Ayush Das"
-                      width={160}
-                      height={160}
+                      fill
                       className="rounded-full object-cover border-4 border-primary/20 shadow-lg"
                       data-ai-hint={authorImage.imageHint}
                     />
@@ -30,16 +29,16 @@ export default function AuthorPage() {
               <h2 className="text-3xl font-bold text-primary">Ayush Das</h2>
               <p className="text-muted-foreground mt-1">Cybersecurity Enthusiast</p>
               <div className="flex space-x-4 mt-4">
-                <Link href="#" className="text-muted-foreground hover:text-primary">
+                <Link href="https://github.com/aayush-xid-su" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">
                   <Github className="h-6 w-6" />
                 </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
+                <Link href="https://linkedin.com/in/ayushdas-11am" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">
                   <Linkedin className="h-6 w-6" />
                 </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
+                <Link href="https://x.com/aayushxidsu" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">
                   <Twitter className="h-6 w-6" />
                 </Link>
-                <Link href="#" className="text-muted-foreground hover:text-primary">
+                <Link href="https://instagram.com/aayush_xid_su" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary">
                   <Instagram className="h-6 w-6" />
                 </Link>
               </div>
