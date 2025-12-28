@@ -33,7 +33,7 @@
     {
       "id": "article-sustainable-farming",
       "description": "A vibrant field with various crops growing under a sunny sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1661328992560-55256f06bdad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGZhcm18ZW58MHx8fHwxNzY2ODQ3MjcyfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1661328992560-55256f06bdad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGZhcm18ZW58MHx8fHwxNzY2ODQ3MjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sustainable farm"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "disease-powdery-mildew",
       "description": "A leaf covered in a white, powdery substance, which is a symptom of powdery mildew.",
-      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "powdery mildew"
     },
     {
@@ -75,19 +75,19 @@
     {
       "id": "article-watering",
       "description": "A person watering a small plant with a watering can.",
-      "imageUrl": "https://images.unsplash.com/photo-1423784346385-c1d4dac9893a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXRlcmluZyUyMHBsYW50fGVufDB8fHx8MTc2Njg4MjMyM3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1423784346385-c1d4dac9893a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXRlcmluZyUyMHBsYW50fGVufDB8fHx8MTc2Njg4MjMyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "watering plant"
     },
     {
       "id": "disease-black-spot",
       "description": "A rose leaf with distinct black spots and a yellowing halo.",
-      "imageUrl": "https://images.unsplash.com/photo-1688647902035-43c2193d582b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHNwb3QlMjByb3NlfGVufDB8fHx8MTc2Njg4MjQzNHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1688647902035-43c2193d582b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHNwb3QlMjByb3NlfGVufDB8fHx8MTc2Njg4MjQzNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black spot rose"
     },
     {
       "id": "disease-corn-rust",
       "description": "A corn leaf showing cinnamon-brown pustules of common rust.",
-      "imageUrl": "https://images.unsplash.com/photo-1629892528796-c179044fceb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwcnVzdHxlbnwwfHx8fDE3NjY4ODI0MzR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1629892528796-c179044fceb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwcnVzdHxlbnwwfHx8fDE3NjY4ODI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "corn rust"
     },
     {
@@ -99,7 +99,7 @@
     {
       "id": "disease-peach-leaf-curl",
       "description": "A peach tree branch with leaves that are thickened, curled, and reddish.",
-      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2OTAyNjY4MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2OTAyNjY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "peach leaf curl"
     },
     {
@@ -111,7 +111,7 @@
     {
       "id": "disease-fire-blight",
       "description": "A pear branch with blackened, wilted leaves and a hooked shoot tip, typical of fire blight.",
-      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJlJTIwYmxpZ2h0JTIwZGlzZWFzZXxlbnwwfHx8fDE3NjkwMjY3NDF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXJlJTIwYmxpZ2h0JTIwZGlzZWFzZXxlbnwwfHx8fDE3NjkwMjY3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blight disease"
     }
   ]
