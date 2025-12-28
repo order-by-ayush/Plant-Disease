@@ -1,3 +1,4 @@
+
 export const diseases = [
   {
     id: "apple-scab",
@@ -268,7 +269,7 @@ export const articles = [
     slug: "introduction-to-sustainable-farming",
     title: "An Introduction to Sustainable Farming",
     excerpt: "Learn the core principles of sustainable agriculture and how it benefits both the environment and your harvest.",
-    author: "Jane Doe",
+    author: "Ayush Das",
     date: "2024-05-15",
     imageUrlId: "article-sustainable-farming",
     content: `
@@ -287,7 +288,7 @@ export const articles = [
     slug: "natural-pest-control-methods",
     title: "Effective Natural Pest Control Methods",
     excerpt: "Discover how to manage garden pests without resorting to harsh chemicals. Protect your plants and the ecosystem.",
-    author: "John Smith",
+    author: "Ayush Das",
     date: "2024-05-20",
     imageUrlId: "article-pest-control",
     content: `
@@ -306,7 +307,7 @@ export const articles = [
     slug: "the-importance-of-soil-health",
     title: "Why Soil Health is the Foundation of a Great Garden",
     excerpt: "Dive deep into the world beneath your feet. Healthy soil means healthy plants. Here's how to build it.",
-    author: "Emily White",
+    author: "Ayush Das",
     date: "2024-05-25",
     imageUrlId: "article-soil-health",
     content: `
@@ -324,7 +325,7 @@ export const articles = [
     slug: "companion-planting-guide",
     title: "A Beginner's Guide to Companion Planting",
     excerpt: "Unlock the secrets of companion planting to create a healthier, more productive garden ecosystem.",
-    author: "Maria Green",
+    author: "Ayush Das",
     date: "2024-06-01",
     imageUrlId: "article-companion-planting",
     content: `
@@ -342,7 +343,7 @@ export const articles = [
     slug: "watering-101",
     title: "Watering Wisely: How to Hydrate Your Plants",
     excerpt: "Master the art of watering. Learn when, how much, and how often to water your plants to prevent common issues.",
-    author: "Alex Fields",
+    author: "Ayush Das",
     date: "2024-06-05",
     imageUrlId: "article-watering",
     content: `
@@ -358,3 +359,5 @@ export const articles = [
     `
   }
 ];
+
+    
