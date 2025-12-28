@@ -88,6 +88,179 @@ export const diseases = [
         "Remove and destroy heavily infected leaves to reduce spread."
     ]
   },
+  {
+    id: "black-spot",
+    name: "Black Spot",
+    plant: "Rose",
+    imageUrlId: "disease-black-spot",
+    description: "Black spot is a common fungal disease of roses caused by Diplocarpon rosae. It manifests as black spots on leaves, which then turn yellow and fall off, weakening the plant.",
+    symptoms: [
+      "Black spots with fringed or feathery margins on the upper surface of leaves.",
+      "The leaf area surrounding the spots turns yellow.",
+      "Infected leaves often drop prematurely, leading to defoliation.",
+      "Raised, reddish-purple spots may appear on canes."
+    ],
+    commonCauses: [
+      "Fungus (Diplocarpon rosae) overwintering in fallen leaves and on infected canes.",
+      "Wet leaf surfaces for 6-9 hours are required for spores to germinate.",
+      "Warm, humid weather promotes the disease."
+    ],
+    prevention: [
+      "Plant resistant rose varieties.",
+      "Clean up all fallen leaves and debris around plants.",
+      "Water at the base of the plant in the morning to allow leaves to dry.",
+      "Prune to improve air circulation."
+    ],
+    treatment: [
+      "Remove and destroy infected leaves and canes as soon as they appear.",
+      "Apply preventative fungicides (e.g., myclobutanil, chlorothalonil, mancozeb) starting in early spring.",
+      "Neem oil or horticultural oil can be effective if applied regularly."
+    ]
+  },
+  {
+    id: "corn-common-rust",
+    name: "Corn Common Rust",
+    plant: "Corn",
+    imageUrlId: "disease-corn-rust",
+    description: "Common rust is a fungal disease of corn caused by Puccinia sorghi. It produces characteristic cinnamon-brown pustules on leaves, which can reduce photosynthetic area and affect yield if severe.",
+    symptoms: [
+      "Small, oval to elongated, cinnamon-brown pustules on both upper and lower leaf surfaces.",
+      "Pustules rupture, releasing powdery reddish-brown spores.",
+      "Pustules darken to black as the plant matures.",
+      "In severe cases, leaves can yellow and die."
+    ],
+    commonCauses: [
+      "Fungus (Puccinia sorghi) spores carried by wind from southern regions.",
+      "Moderate temperatures (60-77°F / 16-25°C) and high humidity.",
+      "Infection typically occurs on younger, upper leaves."
+    ],
+    prevention: [
+      "Planting resistant or tolerant corn hybrids is the most effective method.",
+      "Scout fields early, especially in susceptible hybrids.",
+      "Early planting can sometimes help the crop mature before rust becomes severe."
+    ],
+    treatment: [
+      "Foliar fungicides can be effective if applied at the first sign of disease on susceptible hybrids.",
+      "Applications are most beneficial when made between tasseling and early silking stages.",
+      "Commonly used fungicides include strobilurins and triazoles."
+    ]
+  },
+  {
+    id: "grape-black-rot",
+    name: "Grape Black Rot",
+    plant: "Grape",
+    imageUrlId: "disease-grape-black-rot",
+    description: "Black rot, caused by the fungus Guignardia bidwellii, is one of the most serious diseases of grapes in warm, humid climates. It can infect leaves, shoots, and fruit, potentially destroying the entire crop.",
+    symptoms: [
+      "Small, reddish-brown circular spots on leaves that enlarge and develop black pinpoint fruiting bodies.",
+      "Elongated black lesions on shoots and tendrils.",
+      "Infected berries turn brown, then shrivel into hard, black, wrinkled 'mummies'.",
+      "Mummies are covered in black, pimple-like fruiting bodies."
+    ],
+    commonCauses: [
+      "The fungus Guignardia bidwellii overwintering in mummified berries and cane lesions.",
+      "Warm, wet weather is required for infection.",
+      "Spores are splashed by rain onto new growth."
+    ],
+    prevention: [
+      "Sanitation is critical: remove and destroy all mummified fruit and infected canes during dormant pruning.",
+      "Choose a planting site with good air circulation and sun exposure.",
+      "Promote rapid drying of foliage by controlling weeds and pruning.",
+      "Planting resistant varieties can reduce disease pressure."
+    ],
+    treatment: [
+      "A preventative fungicide spray program is essential for control in susceptible areas.",
+      "Apply fungicides from early shoot growth until the berries begin to ripen.",
+      "Effective fungicides include mancozeb, captan, and myclobutanil."
+    ]
+  },
+  {
+    id: "peach-leaf-curl",
+    name: "Peach Leaf Curl",
+    plant: "Peach & Nectarine",
+    imageUrlId: "disease-peach-leaf-curl",
+    description: "Peach leaf curl is a fungal disease caused by Taphrina deformans. It affects the leaves, flowers, and fruit of peach and nectarine trees, causing distorted growth in early spring.",
+    symptoms: [
+      "Leaves become thickened, puckered, and curled.",
+      "Affected leaves are often reddish or purplish, then turn pale green or yellow.",
+      "A grayish-white powdery spore layer may cover the leaves.",
+      "Infected leaves eventually wither and drop.",
+      "Fruit may be scarred or drop prematurely."
+    ],
+    commonCauses: [
+      "Fungus (Taphrina deformans) that overwinters on the tree's bark and bud scales.",
+      "Spores infect new leaves as buds swell in the spring.",
+      "Cool, wet weather (below 61°F / 16°C) during bud break promotes infection."
+    ],
+    prevention: [
+      "Planting resistant varieties is the best long-term strategy.",
+      "A single, well-timed fungicide spray during the dormant season is the primary control method."
+    ],
+    treatment: [
+      "Fungicide sprays are only effective if applied before buds begin to swell.",
+      "The most critical time to spray is in late fall after leaf drop or in late winter/early spring before bud break.",
+      "Use fungicides containing copper, chlorothalonil, or ziram.",
+      "Once symptoms appear on leaves, it is too late to treat for the current season."
+    ]
+  },
+  {
+    id: "downy-mildew",
+    name: "Downy Mildew",
+    plant: "Cucurbits, Grapes, Basil",
+    imageUrlId: "disease-downy-mildew",
+    description: "Downy mildew is a disease caused by water molds (oomycetes). It primarily affects plant leaves, causing yellow spots and a downy growth, and can spread rapidly in cool, moist conditions.",
+    symptoms: [
+      "Yellow, angular spots on the upper surfaces of leaves, bounded by leaf veins.",
+      "A fuzzy or downy growth, often purplish-gray, on the undersides of the leaves.",
+      "Leaves may turn brown, shrivel, and die.",
+      "Can lead to defoliation and reduced fruit quality."
+    ],
+    commonCauses: [
+      "Various species of oomycetes, specific to the host plant.",
+      "Cool, humid nights and mild, moist days are ideal for infection.",
+      "Spores are spread by wind and rain splash."
+    ],
+    prevention: [
+      "Improve air circulation through proper plant spacing and pruning.",
+      "Avoid overhead watering; use drip irrigation if possible.",
+      "Plant resistant varieties when available.",
+      "Keep the garden free of weeds and plant debris."
+    ],
+    treatment: [
+      "Fungicides are most effective when used preventatively.",
+      "Apply fungicides containing copper, mancozeb, or chlorothalonil.",
+      "For organic control, some copper-based and biological fungicides are available.",
+      "Remove and destroy infected plant parts to slow the spread."
+    ]
+  },
+  {
+    id: "fire-blight",
+    name: "Fire Blight",
+    plant: "Apple & Pear",
+    imageUrlId: "disease-fire-blight",
+    description: "Fire blight is a destructive bacterial disease caused by Erwinia amylovora, primarily affecting apple and pear trees. It gives parts of the tree a scorched appearance, as if by fire.",
+    symptoms: [
+      "Blossoms and shoots wilt and turn black, often forming a characteristic 'shepherd's crook' at the tip.",
+      "Leaves on infected branches turn dark brown to black and remain attached.",
+      "A milky or amber-colored bacterial ooze may exude from infected tissues in humid weather.",
+      "Cankers (dark, sunken areas) can form on branches and trunks."
+    ],
+    commonCauses: [
+      "The bacterium Erwinia amylovora, which overwinters in cankers on infected trees.",
+      "Bacteria are spread by splashing rain, wind, and insects (especially pollinators).",
+      "Warm, humid weather during bloom is highly favorable for new infections."
+    ],
+    prevention: [
+      "Avoid excessive nitrogen fertilization, which promotes susceptible succulent growth.",
+      "Select resistant varieties or rootstocks.",
+      "During the dormant season, prune out all cankers and dead branches, cutting well into healthy wood."
+    ],
+    treatment: [
+      "Prune out infected shoots and branches as soon as they appear, cutting at least 8-12 inches below any visible symptoms. Sanitize pruning tools between cuts.",
+      "Antibiotic sprays (streptomycin) can be applied during bloom to protect flowers, but timing is critical.",
+      "Copper sprays applied during dormancy can help reduce the overwintering bacteria."
+    ]
+  }
 ];
 
 export const articles = [

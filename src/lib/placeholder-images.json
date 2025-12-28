@@ -83,6 +83,42 @@
       "description": "A person watering a small plant with a watering can.",
       "imageUrl": "https://images.unsplash.com/photo-1423784346385-c1d4dac9893a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3YXRlcmluZyUyMHBsYW50fGVufDB8fHx8MTc2Njg4MjMyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "watering plant"
+    },
+    {
+      "id": "disease-black-spot",
+      "description": "A rose leaf with distinct black spots and yellowing halo.",
+      "imageUrl": "https://images.unsplash.com/photo-1688647902035-43c2193d582b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMHNwb3QlMjByb3NlfGVufDB8fHx8MTc2Njg4MjQzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black spot rose"
+    },
+    {
+      "id": "disease-corn-rust",
+      "description": "A corn leaf showing cinnamon-brown pustules of common rust.",
+      "imageUrl": "https://images.unsplash.com/photo-1629892528796-c179044fceb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3JuJTIwcnVzdHxlbnwwfHx8fDE3NjY4ODI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn rust"
+    },
+    {
+      "id": "disease-grape-black-rot",
+      "description": "A bunch of grapes with some berries shriveled and black from black rot disease.",
+      "imageUrl": "https://images.unsplash.com/photo-1601699702288-3619934c7c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmFwZSUyMGRpc2Vhc2V8ZW58MHx8fHwxNzY2ODgyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grape disease"
+    },
+    {
+      "id": "disease-peach-leaf-curl",
+      "description": "A peach tree branch with leaves that are thickened, curled, and reddish.",
+      "imageUrl": "https://images.unsplash.com/photo-1621833509172-861058223455?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFjaCUyMGxlYWYlMjBjdXJsfGVufDB8fHx8MTc2Njg4MjQzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peach leaf curl"
+    },
+    {
+      "id": "disease-downy-mildew",
+      "description": "A cucumber leaf with angular, yellow spots characteristic of downy mildew.",
+      "imageUrl": "https://images.unsplash.com/photo-1632879555627-2d1c6e13f99a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb3R0ZW4lMjBsZWFmfGVufDB8fHx8MTc2Njg4MjQzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rotten leaf"
+    },
+    {
+      "id": "disease-fire-blight",
+      "description": "A pear branch with blackened, wilted leaves and a hooked shoot tip, typical of fire blight.",
+      "imageUrl": "https://images.unsplash.com/photo-1587342683833-28c23507e7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaWxlJTIwZGlzZWFzZXxlbnwwfHx8fDE3NjY4ODI0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blight disease"
     }
   ]
 }
