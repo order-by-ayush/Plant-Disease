@@ -15,7 +15,7 @@ const DiagnosePlantDiseaseAndSuggestRemediesInputSchema = z.object({
   photoDataUri: z
     .string()
     .describe(
-      'A photo of a plant leaf, as a data URI that must include a MIME type and use Base64 encoding. Expected format: \'data:<mimetype>;base64,<encoded_data>\'.' 
+      'A photo of a plant leaf, as a data URI that must include a MIME type and use Base64 encoding. Expected format: \'data:<mimetype>;base64,<encoded_data>\'.'
     ),
 });
 
@@ -42,6 +42,7 @@ const prompt = ai.definePrompt({
   name: 'diagnosePlantDiseaseAndSuggestRemediesPrompt',
   input: {schema: DiagnosePlantDiseaseAndSuggestRemediesInputSchema},
   output: {schema: DiagnosePlantDiseaseAndSuggestRemediesOutputSchema},
+  model: 'googleai/gemini-pro-vision',
   prompt: `You are an AI assistant specialized in diagnosing plant diseases and suggesting remedies based on uploaded images.
 
   Analyze the image of the plant leaf and provide the following information:
