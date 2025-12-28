@@ -1205,10 +1205,10 @@ function ImprintDialog() {
 
 export function Footer() {
   const socialLinks = [
-    { name: "LinkedIn", href: "#", icon: <Linkedin className="h-5 w-5" /> },
-    { name: "Instagram", href: "#", icon: <Instagram className="h-5 w-5" /> },
-    { name: "Twitter", href: "#", icon: <Twitter className="h-5 w-5" /> },
-    { name: "GitHub", href: "#", icon: <Github className="h-5 w-5" /> },
+    { name: "LinkedIn", href: "https://linkedin.com/in/ayushdas-11am", icon: <Linkedin className="h-5 w-5" /> },
+    { name: "Instagram", href: "https://instagram.com/aayush_xid_su", icon: <Instagram className="h-5 w-5" /> },
+    { name: "Twitter", href: "https://x.com/aayushxidsu", icon: <Twitter className="h-5 w-5" /> },
+    { name: "GitHub", href: "https://github.com/aayush-xid-su", icon: <Github className="h-5 w-5" /> },
   ];
 
   return (
