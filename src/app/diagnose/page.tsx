@@ -382,79 +382,83 @@ export default function DiagnosePage() {
           </Card>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <Card>
+            <div className="space-y-6">
+              <Card>
+                  <CardHeader>
+                      <CardTitle className="font-headline text-2xl">Description</CardTitle>
+                  </CardHeader>
+                  <CardContent className="prose prose-sm max-w-none text-muted-foreground">
+                      <p>{result.description}</p>
+                  </CardContent>
+              </Card>
+              <Card>
+                  <CardHeader>
+                      <CardTitle className="font-headline text-2xl">Symptoms</CardTitle>
+                  </CardHeader>
+                  <CardContent className="prose prose-sm max-w-none text-muted-foreground">
+                      <ul className="list-disc list-inside">
+                          {result.symptoms.map((symptom, index) => (
+                              <li key={index}>{symptom}</li>
+                          ))}
+                      </ul>
+                  </CardContent>
+              </Card>
+              <Card>
                 <CardHeader>
-                    <CardTitle className="font-headline text-2xl">Description</CardTitle>
+                  <CardTitle className="font-headline text-2xl">Treatment</CardTitle>
                 </CardHeader>
-                <CardContent className="prose prose-sm max-w-none text-muted-foreground">
-                    <p>{result.description}</p>
+                <CardContent>
+                  <ul className="space-y-2 text-muted-foreground">
+                    {result.treatment.map((step, index) => (
+                      <li key={index} className="flex items-start gap-2">
+                        <CheckCircle2 className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </CardContent>
-            </Card>
-            <Card>
+              </Card>
+            </div>
+            <div className="space-y-6">
+              <Card>
+                  <CardContent className="pt-6">
+                      {(() => {
+                        const microImage = PlaceHolderImages.find(p => p.id === result.microscopicViewId);
+                        return microImage && (
+                          <Image
+                            src={microImage.imageUrl}
+                            alt={`${result.diseaseName} microscopic view`}
+                            width={600}
+                            height={400}
+                            className="rounded-lg w-full h-auto object-cover mb-4"
+                            data-ai-hint={microImage.imageHint}
+                          />
+                        )
+                      })()}
+                      <h3 className="font-headline text-2xl mb-2">Common Causes</h3>
+                       <ul className="list-disc list-inside prose prose-sm max-w-none text-muted-foreground">
+                          {result.commonCauses.map((cause, index) => (
+                              <li key={index}>{cause}</li>
+                          ))}
+                      </ul>
+                  </CardContent>
+              </Card>
+              <Card>
                 <CardHeader>
-                    <CardTitle className="font-headline text-2xl">Symptoms</CardTitle>
+                  <CardTitle className="font-headline text-2xl">Prevention</CardTitle>
                 </CardHeader>
-                <CardContent className="prose prose-sm max-w-none text-muted-foreground">
-                    <ul className="list-disc list-inside">
-                        {result.symptoms.map((symptom, index) => (
-                            <li key={index}>{symptom}</li>
-                        ))}
-                    </ul>
+                <CardContent>
+                  <ul className="space-y-2 text-muted-foreground">
+                    {result.prevention.map((step, index) => (
+                      <li key={index} className="flex items-start gap-2">
+                        <Info className="h-5 w-5 text-blue-500 mt-0.5 shrink-0" />
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </CardContent>
-            </Card>
-            <Card>
-                <CardContent className="pt-6">
-                    {(() => {
-                      const microImage = PlaceHolderImages.find(p => p.id === result.microscopicViewId);
-                      return microImage && (
-                        <Image
-                          src={microImage.imageUrl}
-                          alt={`${result.diseaseName} microscopic view`}
-                          width={600}
-                          height={400}
-                          className="rounded-lg w-full h-auto object-cover mb-4"
-                          data-ai-hint={microImage.imageHint}
-                        />
-                      )
-                    })()}
-                    <h3 className="font-headline text-2xl mb-2">Common Causes</h3>
-                     <ul className="list-disc list-inside prose prose-sm max-w-none text-muted-foreground">
-                        {result.commonCauses.map((cause, index) => (
-                            <li key={index}>{cause}</li>
-                        ))}
-                    </ul>
-                </CardContent>
-            </Card>
-            <Card>
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl">Treatment</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-2 text-muted-foreground">
-                  {result.treatment.map((step, index) => (
-                    <li key={index} className="flex items-start gap-2">
-                      <CheckCircle2 className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
-                      <span>{step}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl">Prevention</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-2 text-muted-foreground">
-                  {result.prevention.map((step, index) => (
-                    <li key={index} className="flex items-start gap-2">
-                      <Info className="h-5 w-5 text-blue-500 mt-0.5 shrink-0" />
-                      <span>{step}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
+              </Card>
+            </div>
           </div>
 
           <Alert className="mt-6 bg-blue-50 dark:bg-blue-900/20 border-blue-200 dark:border-blue-800">
