@@ -9,13 +9,14 @@
  */
 
 import {ai} from '@/ai/genkit';
+import {withCloudProject} from '@genkit-ai/google-genai';
 import {z} from 'genkit';
 
 const DiagnosePlantDiseaseAndSuggestRemediesInputSchema = z.object({
   photoDataUri: z
     .string()
     .describe(
-      'A photo of a plant leaf, as a data URI that must include a MIME type and use Base64 encoding. Expected format: \'data:<mimetype>;base64,<encoded_data>\'.'
+      "A photo of a plant leaf, as a data URI that must include a MIME type and use Base64 encoding. Expected format: 'data:<mimetype>;base64,<encoded_data>'."
     ),
 });
 
@@ -65,7 +66,12 @@ const diagnosePlantDiseaseAndSuggestRemediesFlow = ai.defineFlow(
     outputSchema: DiagnosePlantDiseaseAndSuggestRemediesOutputSchema,
   },
   async input => {
-    const {output} = await prompt(input);
+    const {output} = await withCloudProject(
+      'studio-4293394437-71df6',
+      async () => {
+        return await prompt(input);
+      }
+    );
     return output!;
   }
 );
