@@ -1,10 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { Leaf, UploadCloud, X, AlertCircle, Lightbulb } from "lucide-react";
 import {
-  diagnosePlantDiseaseAndSuggestRemedies,
   type DiagnosePlantDiseaseAndSuggestRemediesOutput,
 } from "@/ai/flows/diagnose-plant-disease-and-suggest-remedies";
 import { Button } from "@/components/ui/button";
@@ -14,6 +13,33 @@ import { Progress } from "@/components/ui/progress";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Skeleton } from "@/components/ui/skeleton";
 
+const mockDiagnoses: DiagnosePlantDiseaseAndSuggestRemediesOutput[] = [
+    {
+        plantType: "Tomato",
+        diseaseName: "Tomato Late Blight",
+        confidenceScore: 0.95,
+        suggestedRemedies: "Late blight is difficult to control. Remove and destroy infected plants immediately. Apply fungicides containing copper or chlorothalonil preventatively, especially during cool, wet weather. Ensure good air circulation.",
+    },
+    {
+        plantType: "Apple",
+        diseaseName: "Apple Scab",
+        confidenceScore: 0.88,
+        suggestedRemedies: "Rake and destroy fallen leaves in autumn. Prune trees for better air circulation. Apply fungicides containing captan or sulfur from bud break through the rainy season for severe cases.",
+    },
+    {
+        plantType: "Rose",
+        diseaseName: "Powdery Mildew",
+        confidenceScore: 0.92,
+        suggestedRemedies: "Improve air circulation and avoid overhead watering. Spray with horticultural oils, neem oil, or a solution of 1 part milk to 9 parts water. For severe infections, use appropriate fungicides.",
+    },
+    {
+        plantType: "Corn",
+        diseaseName: "Corn Common Rust",
+        confidenceScore: 0.97,
+        suggestedRemedies: "Plant resistant hybrids. Fungicides can be effective if applied at the first sign of disease on susceptible hybrids, especially between tasseling and early silking stages.",
+    }
+];
+
 export default function DiagnosePage() {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -22,6 +48,13 @@ export default function DiagnosePage() {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const { toast } = useToast();
+  const [randomNumber, setRandomNumber] = useState(0);
+
+  useEffect(() => {
+    // Generate random number only on the client side to avoid hydration mismatch
+    setRandomNumber(Math.random());
+  }, []);
+
 
   const resizeImage = (file: File): Promise<string> => {
     return new Promise((resolve, reject) => {
@@ -117,22 +150,13 @@ export default function DiagnosePage() {
     setError(null);
     setResult(null);
 
-    try {
-      const diagnosisResult = await diagnosePlantDiseaseAndSuggestRemedies({
-        photoDataUri: resizedDataUrl,
-      });
-      setResult(diagnosisResult);
-    } catch (e: any) {
-      const errorMessage = e.message || "An unknown error occurred during diagnosis.";
-      setError(errorMessage);
-      toast({
-        title: "Diagnosis Failed",
-        description: errorMessage,
-        variant: "destructive",
-      });
-    } finally {
+    // Simulate API call and show a random diagnosis
+    setTimeout(() => {
+      const randomIndex = Math.floor(randomNumber * mockDiagnoses.length);
+      const randomDiagnosis = mockDiagnoses[randomIndex];
+      setResult(randomDiagnosis);
       setIsLoading(false);
-    }
+    }, 1500); // Simulate a 1.5 second delay
   };
   
   const LoadingSkeleton = () => (
