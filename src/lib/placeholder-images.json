@@ -117,31 +117,31 @@
     {
       "id": "disease-bacterial-blight-micro",
       "description": "Microscopic view of Xanthomonas campestris bacteria.",
-      "imageUrl": "https://images.unsplash.com/photo-1631824681694-60908ffbbff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWljcm9zY29waWMlMjBiYWN0ZXJpYXxlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/premium-photo/nazca-booby-sula-granti-flies-beautifully-against-backdrop-ocean_187194-2384.jpg?w=740",
       "imageHint": "microscopic bacteria"
     },
     {
       "id": "disease-tomato-blight-micro",
       "description": "Microscopic view of Phytophthora infestans.",
-      "imageUrl": "https://images.unsplash.com/photo-1760018038101-996b212f8364?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMG1vbGR8ZW58MHx8fHwxNzY3MDMwMDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/premium-photo/soil-microbes-compost-farm-india_866797-806.jpg",
       "imageHint": "microscopic mold"
     },
     {
       "id": "disease-powdery-mildew-micro",
       "description": "Microscopic view of Erysiphales fungi.",
-      "imageUrl": "https://images.unsplash.com/photo-1759522227478-25df2e6cdcf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMGZ1bmd1c3xlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/premium-photo/soil-fungi-growing-cycling-nutrients-healthy-ecosystem-sustainable-farm_866797-21376.jpg?w=740",
       "imageHint": "microscopic fungus"
     },
     {
       "id": "disease-apple-scab-micro",
       "description": "Microscopic view of Venturia inaequalis fungus.",
-      "imageUrl": "https://images.unsplash.com/photo-1759522227478-25df2e6cdcf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMGZ1bmd1c3xlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/premium-photo/sputum-smear-afb-stain-microscopic-show-microbacterium-tuberculosis-tb-mtb-test-medical-lab_581734-259.jpg?w=740",
       "imageHint": "microscopic fungus"
     },
     {
       "id": "disease-black-spot-micro",
       "description": "Microscopic view of Diplocarpon rosae fungus.",
-      "imageUrl": "https://images.unsplash.com/photo-1759522227478-25df2e6cdcf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMGZ1bmd1c3xlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://img.freepik.com/premium-photo/sputum-phlegm-smear-afb-stain-microscopy-showing-macrobacterium-tuberculosis-bacteria-mtb_595440-2530.jpg?w=740",
       "imageHint": "microscopic fungus"
     }
   ]
