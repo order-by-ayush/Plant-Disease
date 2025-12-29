@@ -57,13 +57,13 @@
     {
       "id": "disease-tomato-blight",
       "description": "A tomato plant with leaves that have yellowing and brown spots, indicative of blight.",
-      "imageUrl": "https://images.unsplash.com/photo-1648822825892-ee88e97bdd34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0b21hdG8lMjBibGlnaHR8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1648822825892-ee88e97bdd34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0b21hdG8lMjBibGlnaHR8ZW58MHx8fHwxNzY2ODQ3MjcxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "tomato blight"
     },
     {
       "id": "disease-powdery-mildew",
       "description": "A leaf covered in a white, powdery substance, which is a symptom of powdery mildew.",
-      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1707339022313-58ba53a8423d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3dkZXJ5JTIwbWlsZGV3fGVufDB8fHx8MTc2Njg0NzI3MXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "powdery mildew"
     },
     {
@@ -113,6 +113,24 @@
       "description": "A pear branch with blackened, wilted leaves and a hooked shoot tip, typical of fire blight.",
       "imageUrl": "https://img.freepik.com/free-photo/arrangement-with-basket-red-apples_23-2148262645.jpg?t=st=1766948232~exp=1766951832~hmac=a72c923e6022bc00fa596561e90858e17293986d3bf759282feac7c2b48d3398&w=1480",
       "imageHint": "blight disease"
+    },
+    {
+      "id": "disease-bacterial-blight-micro",
+      "description": "Microscopic view of Xanthomonas campestris bacteria.",
+      "imageUrl": "https://images.unsplash.com/photo-1631824681694-60908ffbbff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWljcm9zY29waWMlMjBiYWN0ZXJpYXxlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "microscopic bacteria"
+    },
+    {
+      "id": "disease-tomato-blight-micro",
+      "description": "Microscopic view of Phytophthora infestans.",
+      "imageUrl": "https://images.unsplash.com/photo-1760018038101-996b212f8364?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMG1vbGR8ZW58MHx8fHwxNzY3MDMwMDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "microscopic mold"
+    },
+    {
+      "id": "disease-powdery-mildew-micro",
+      "description": "Microscopic view of Erysiphales fungi.",
+      "imageUrl": "https://images.unsplash.com/photo-1759522227478-25df2e6cdcf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWNyb3Njb3BpYyUyMGZ1bmd1c3xlbnwwfHx8fDE3NjcwMzAwMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "microscopic fungus"
     }
   ]
 }
