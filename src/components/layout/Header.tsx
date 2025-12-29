@@ -7,7 +7,7 @@ import { useState } from "react";
 
 import { Logo } from "@/components/icons/Logo";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -53,7 +53,7 @@ export function Header() {
 
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Link href="/author">
-            <Button>Author</Button>
+            <Button className="transform transition-transform duration-300 hover:-translate-y-1">Author</Button>
           </Link>
 
           {/* Mobile Navigation */}
@@ -66,6 +66,7 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="left">
+                <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
                 <div className="flex flex-col gap-6 p-6">
                   <Link href="/" onClick={() => setIsMobileMenuOpen(false)}>
                     <Logo />
