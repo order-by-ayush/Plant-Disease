@@ -1049,7 +1049,10 @@ export function Footer() {
             <h3 className="font-headline text-3xl font-extrabold tracking-tight text-white">AYUVAN</h3>
             <MadeWithLove />
             <p className="text-sm text-primary-foreground/90">
-              Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture.
+              Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture. 
+            </p>
+            <p>
+               BUILT IN XIDOTIC LAB || MADE FOR FARMER 
             </p>
             <p className="text-xs text-primary-foreground/90 pt-4">
               © 2024 AYUVAN. All rights reserved
