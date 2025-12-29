@@ -121,6 +121,65 @@ const mockDiagnoses: MockDiagnosis[] = [
             "Choose resistant plant varieties."
         ],
         microscopicViewId: "disease-powdery-mildew-micro",
+    },
+    {
+        diseaseName: "Apple Scab",
+        scientificName: "Venturia inaequalis",
+        riskLevel: 'Medium',
+        confidenceScore: 0.88,
+        description: "Apple scab is a common disease of apple and crabapple trees, causing cosmetic blemishes on fruit and leaves. In severe cases, it can lead to defoliation, which weakens the tree.",
+        symptoms: [
+            "Olive-green to brown spots on leaves",
+            "Spots may feel velvety",
+            "Twisted and puckered leaves",
+            "Dark, corky, and cracked spots on fruit"
+        ],
+        commonCauses: [
+            "Fungus overwintering on fallen leaves",
+            "Cool, wet spring weather",
+            "Poor air circulation in the canopy"
+        ],
+        treatment: [
+            "Apply fungicides preventatively",
+            "Use products containing captan, sulfur, or myclobutanil",
+            "Follow spray schedules from bud break"
+        ],
+        prevention: [
+            "Choose resistant varieties",
+            "Rake and destroy fallen leaves in autumn",
+            "Prune trees to improve air circulation"
+        ],
+        microscopicViewId: "disease-apple-scab-micro",
+    },
+    {
+        diseaseName: "Rose Black Spot",
+        scientificName: "Diplocarpon rosae",
+        riskLevel: 'Medium',
+        confidenceScore: 0.91,
+        description: "Black spot is a common fungal disease affecting roses, leading to defoliation and weakened plants. It is characterized by black spots on leaves, which then turn yellow and fall off.",
+        symptoms: [
+            "Black spots with fringed margins on leaves",
+            "Yellowing around the spots",
+            "Premature leaf drop",
+            "Raised, reddish-purple spots on canes"
+        ],
+        commonCauses: [
+            "Fungus overwintering in fallen leaves and on canes",
+            "Wet leaf surfaces for several hours",
+            "Warm, humid weather"
+        ],
+        treatment: [
+            "Remove and destroy infected leaves and canes",
+            "Apply fungicides like myclobutanil or chlorothalonil",
+            "Neem oil can be effective if applied regularly"
+        ],
+        prevention: [
+            "Plant resistant rose varieties",
+            "Clean up all fallen leaves and debris",
+            "Water at the base of the plant in the morning",
+            "Prune to improve air circulation"
+        ],
+        microscopicViewId: "disease-black-spot-micro",
     }
 ];
 
