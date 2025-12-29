@@ -388,7 +388,13 @@ export default function DiagnosePage() {
                 </CardHeader>
                 <CardContent className="prose prose-sm max-w-none text-muted-foreground">
                     <p>{result.description}</p>
-                    <h3 className="font-headline text-xl mt-4">Symptoms</h3>
+                </CardContent>
+            </Card>
+            <Card>
+                <CardHeader>
+                    <CardTitle className="font-headline text-2xl">Symptoms</CardTitle>
+                </CardHeader>
+                <CardContent className="prose prose-sm max-w-none text-muted-foreground">
                     <ul className="list-disc list-inside">
                         {result.symptoms.map((symptom, index) => (
                             <li key={index}>{symptom}</li>
