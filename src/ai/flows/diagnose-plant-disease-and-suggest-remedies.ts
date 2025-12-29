@@ -9,7 +9,6 @@
  */
 
 import {ai} from '@/ai/genkit';
-import {withCloudProject} from '@genkit-ai/google-genai';
 import {z} from 'genkit';
 
 const DiagnosePlantDiseaseAndSuggestRemediesInputSchema = z.object({
@@ -66,12 +65,7 @@ const diagnosePlantDiseaseAndSuggestRemediesFlow = ai.defineFlow(
     outputSchema: DiagnosePlantDiseaseAndSuggestRemediesOutputSchema,
   },
   async input => {
-    const {output} = await withCloudProject(
-      'studio-4293394437-71df6',
-      async () => {
-        return await prompt(input);
-      }
-    );
+    const {output} = await prompt(input);
     return output!;
   }
 );
