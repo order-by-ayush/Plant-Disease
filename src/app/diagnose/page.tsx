@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { Leaf, UploadCloud, X, AlertCircle, Lightbulb, TriangleAlert } from "lucide-react";
+import { Leaf, UploadCloud, X, AlertCircle, Lightbulb, TriangleAlert, CheckCircle2, Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -20,6 +20,8 @@ interface MockDiagnosis {
   description: string;
   symptoms: string[];
   commonCauses: string[];
+  treatment: string[];
+  prevention: string[];
   microscopicViewId: string;
 }
 
@@ -34,13 +36,29 @@ const mockDiagnoses: MockDiagnosis[] = [
             "Water-soaked spots on leaves",
             "Brown or black lesions with yellow halos",
             "Wilting of affected branches",
-            "Leaf drop and defoliation"
+            "Leaf drop and defoliation",
+            "Stem cankers and dieback"
         ],
         commonCauses: [
             "Bacterial infection spread by water splash",
             "Wounds from insects or pruning",
             "High humidity and rainfall",
-            "Contaminated tools or hands"
+            "Contaminated tools or hands",
+            "Infected plant material"
+        ],
+        treatment: [
+            "Remove and destroy infected plant parts",
+            "Apply copper-based bactericides",
+            "Disinfect tools between plants",
+            "Improve drainage and air circulation",
+            "Avoid working with wet plants"
+        ],
+        prevention: [
+            "Use certified disease-free seeds and plants",
+            "Disinfect tools regularly",
+            "Avoid overhead irrigation",
+            "Remove infected debris promptly",
+            "Quarantine new plants before planting"
         ],
         microscopicViewId: "disease-bacterial-blight-micro",
     },
@@ -60,6 +78,18 @@ const mockDiagnoses: MockDiagnosis[] = [
             "Spores traveling long distances on the wind.",
             "Infected potato tubers or volunteer plants from the previous season."
         ],
+        treatment: [
+            "Remove and destroy infected plants immediately.",
+            "Apply targeted fungicides containing copper or chlorothalonil.",
+            "Ensure good coverage of all plant surfaces.",
+            "Alternate fungicides to prevent resistance."
+        ],
+        prevention: [
+            "Plant certified disease-free seeds and plants.",
+            "Ensure good spacing for air circulation.",
+            "Water at the base of the plant to keep foliage dry.",
+            "Monitor weather forecasts for favorable conditions."
+        ],
         microscopicViewId: "disease-tomato-blight-micro",
     },
     {
@@ -77,6 +107,18 @@ const mockDiagnoses: MockDiagnosis[] = [
             "Fungi that thrive in both high humidity and dry conditions.",
             "Poor air circulation and crowded planting.",
             "Shady conditions can encourage its development."
+        ],
+        treatment: [
+            "Spray with horticultural oils or neem oil.",
+            "Potassium bicarbonate solutions can be effective.",
+            "Remove and destroy heavily infected leaves.",
+            "For severe cases, use sulfur-based fungicides."
+        ],
+        prevention: [
+            "Provide good air circulation.",
+            "Avoid overhead watering.",
+            "Plant in sunny locations.",
+            "Choose resistant plant varieties."
         ],
         microscopicViewId: "disease-powdery-mildew-micro",
     }
@@ -376,6 +418,36 @@ export default function DiagnosePage() {
                         ))}
                     </ul>
                 </CardContent>
+            </Card>
+            <Card>
+              <CardHeader>
+                <CardTitle className="font-headline text-2xl">Treatment</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-2 text-muted-foreground">
+                  {result.treatment.map((step, index) => (
+                    <li key={index} className="flex items-start gap-2">
+                      <CheckCircle2 className="h-5 w-5 text-green-500 mt-0.5 shrink-0" />
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardHeader>
+                <CardTitle className="font-headline text-2xl">Prevention</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-2 text-muted-foreground">
+                  {result.prevention.map((step, index) => (
+                    <li key={index} className="flex items-start gap-2">
+                      <Info className="h-5 w-5 text-blue-500 mt-0.5 shrink-0" />
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
             </Card>
           </div>
 
