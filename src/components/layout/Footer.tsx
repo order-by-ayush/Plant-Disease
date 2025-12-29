@@ -1052,7 +1052,7 @@ export function Footer() {
               Experience an intelligent farming platform that seamlessly uses AI to detect plant diseases from leaf images, diagnose health issues early, and recommend effective remedies — all powered by trained datasets for smarter, sustainable agriculture. 
             </p>
             <p>
-               BUILT IN XIDOTIC LAB PVT LTD || MADE FOR FARMER 
+               BUILT IN XIDOTIC LAB PVT LTD INDIA|| MADE FOR FARMER 
             </p>
             <p className="text-xs text-primary-foreground/90 pt-4">
               © 2024 AYUVAN. All rights reserved
