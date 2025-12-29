@@ -1,3 +1,6 @@
+
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Bot, BookOpen, Newspaper, Camera, Stethoscope, Target, BrainCircuit, Globe, Leaf, Mail, Phone, MapPin } from "lucide-react";
@@ -7,7 +10,12 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { articles } from "@/lib/mock-data";
 import { Badge } from "@/components/ui/badge";
-import { ContactFormSection } from "@/components/layout/ContactFormSection";
+import dynamic from "next/dynamic";
+
+const ContactFormSection = dynamic(
+  () => import('@/components/layout/ContactFormSection').then(mod => mod.ContactFormSection),
+  { ssr: false }
+);
 
 
 const benefits = [
@@ -87,10 +95,10 @@ export default function Home() {
               </p>
               <div className="flex flex-col gap-4 sm:flex-row sm:justify-center md:justify-start">
                 <Link href="/diagnose">
-                  <Button size="lg" className="w-full sm:w-auto">Detect</Button>
+                  <Button size="lg" className="w-full sm:w-auto transform transition-transform duration-300 hover:-translate-y-1">Detect</Button>
                 </Link>
                 <Link href="/about">
-                  <Button size="lg" variant="secondary" className="w-full sm:w-auto">About</Button>
+                  <Button size="lg" variant="secondary" className="w-full sm:w-auto transform transition-transform duration-300 hover:-translate-y-1">About</Button>
                 </Link>
               </div>
               <div className="flex items-center justify-center gap-4 text-sm text-muted-foreground md:justify-start">
@@ -313,3 +321,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
